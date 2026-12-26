@@ -790,3 +790,94 @@ body.auction-view .soon{color:#e5c27b;border-color:#e5c27b77}
 /* Coming Soon: ursprüngliche Badge-Größe, goldene Hervorhebung bleibt */
 .mode-layout>.mini-mode.locked .soon{padding:5px 9px;font-size:8px;letter-spacing:1.35px;box-shadow:0 0 0 1px #d6a84b18,0 2px 8px #0004}
 
+
+
+/* Durchgehende Ingame-Farbwelten für Bieterkrieg und Shop */
+body.auction-view .game-top,
+body.auction-view .team-auction-item,
+body.auction-view .auction-status,
+body.auction-view .team-budget-row,
+body.auction-view .team-progress-note,
+body.auction-view .team-offer,
+body.auction-view .panel,
+body.auction-view .shirt-card,
+body.auction-view .rating-card,
+body.auction-view .hero,
+body.auction-view .decision,
+body.auction-view .team-rules{
+ border-color:#a94a426e;
+}
+body.auction-view .game-top,
+body.auction-view .team-auction-item,
+body.auction-view .panel,
+body.auction-view .shirt-card,
+body.auction-view .rating-card,
+body.auction-view .team-rules{
+ background:linear-gradient(145deg,#2b1d1b,#171719 78%);
+ box-shadow:0 12px 32px #0005,inset 0 0 0 1px #e5a07808;
+}
+body.auction-view .round-label,
+body.auction-view .team-auction-item>small,
+body.auction-view .eyebrow{color:#e5a08a}
+body.auction-view .game-title,
+body.auction-view .team-auction-item h2,
+body.auction-view .rating-value{color:#f4d8c8}
+body.auction-view .player-chip{border-color:#b94a405e;background:#3a211f;color:#f5e4d8}
+body.auction-view .player-chip strong,
+body.auction-view .team-budget-row b{color:#f08b78}
+body.auction-view .progress span{background:#59302d}
+body.auction-view .progress span.done{background:linear-gradient(90deg,#a6322c,#e07861)}
+body.auction-view .team-offer{background:linear-gradient(145deg,#382321,#20191a);color:#f5e5dc}
+body.auction-view .team-offer:hover:not(:disabled){border-color:#e07861;background:linear-gradient(145deg,#50302b,#2a1c1c)}
+body.auction-view .team-offer .offer-price{background:#8e302b;color:#fff0e7}
+body.auction-view .primary-action,
+body.auction-view .secondary-action{background:linear-gradient(110deg,#a83b32,#702722);border-color:#d16b5d;color:#fff2e9}
+body.auction-view .quiet-action{border-color:#a94a4280;color:#f0c8b8;background:#392321}
+body.auction-view input:not([type=range]),
+body.auction-view textarea{border-color:#99534b;background:#171516;color:#fff0e8}
+body.auction-view input[type=range]{accent-color:#d75d4e}
+body.auction-view .score{color:#f0a08d}
+body.auction-view .danger-action{background:#672522;border-color:#b74a40;color:#fff0e8}
+
+body.shop-view .game-top,
+body.shop-view .team-auction-item,
+body.shop-view .auction-status,
+body.shop-view .team-budget-row,
+body.shop-view .team-progress-note,
+body.shop-view .team-offer,
+body.shop-view .panel,
+body.shop-view .shirt-card,
+body.shop-view .rating-card,
+body.shop-view .hero,
+body.shop-view .decision,
+body.shop-view .team-rules{border-color:#b88c3e70}
+body.shop-view .game-top,
+body.shop-view .team-auction-item,
+body.shop-view .panel,
+body.shop-view .shirt-card,
+body.shop-view .rating-card,
+body.shop-view .team-rules{
+ background:linear-gradient(145deg,#332817,#1b1811 78%);
+ box-shadow:0 12px 32px #0005,inset 0 0 0 1px #ffe6a508;
+}
+body.shop-view .round-label,
+body.shop-view .team-auction-item>small,
+body.shop-view .eyebrow{color:#e5c27b}
+body.shop-view .game-title,
+body.shop-view .team-auction-item h2,
+body.shop-view .rating-value{color:#ffe6ad}
+body.shop-view .player-chip{border-color:#b88c3e70;background:#3b2c18;color:#fff0cf}
+body.shop-view .player-chip strong,
+body.shop-view .team-budget-row b{color:#f0c45f}
+body.shop-view .progress span{background:#514025}
+body.shop-view .progress span.done{background:linear-gradient(90deg,#a97827,#e5c27b)}
+body.shop-view .team-offer{background:linear-gradient(145deg,#403019,#251d11);color:#fff0d0}
+body.shop-view .team-offer:hover:not(:disabled){border-color:#e5c27b;background:linear-gradient(145deg,#57401e,#302311)}
+body.shop-view .team-offer .offer-price{background:#a8792b;color:#fff6dc}
+body.shop-view .primary-action,
+body.shop-view .secondary-action{background:linear-gradient(110deg,#d6ad50,#986820);border-color:#f0d18a;color:#241a0b}
+body.shop-view .quiet-action{border-color:#b88c3e88;color:#ffe6ad;background:#382b18}
+body.shop-view input:not([type=range]),
+body.shop-view textarea{border-color:#9c793a;background:#19160f;color:#fff1d2}
+body.shop-view input[type=range]{accent-color:#d6ad50}
+body.shop-view .score{color:#f0cf79}
