@@ -131,13 +131,24 @@ function modeGroup(mode='Classic'){
 }
 function isLeaderboardMatch(m){return !!modeGroup(m.mode||'Classic') && !['Player Picks mit Trios','Trikot-Duell','Knack den Code'].includes(m.mode)}
 function filterMatches(h,filter){return h.filter(m=>isLeaderboardMatch(m)&&(filter==='Gesamt'||modeGroup(m.mode||'Classic')===filter))}
-async function fetchPublicHistory(){
- if(!supabaseClient)return null;
- try{
-  const {data,error}=await supabaseClient.from('matches').select('*').order('created_at',{ascending:false}).limit(500);
-  if(error)throw error;
-  return (data||[]).map(row=>({id:row.id,date:row.created_at,players:(row.match_data||[]).map((p,i)=>({...p,name:p.name|| (i===0?row.player_one:row.player_two),rating:Number(p.rating??(i===0?row.player_one_rating:row.player_two_rating))})),winner:row.winner,score:[row.player_one_rating,row.player_two_rating],mode:row.mode||'Classic',source:'public'}));
- }catch(e){console.warn('Öffentliche Spiele konnten nicht geladen werden:',e.message);return []}
+let publicHistoryCache=null,publicHistoryCacheAt=0,publicHistoryRequest=null,publicHistoryError='';
+async function fetchPublicHistory(force=false){
+ if(!supabaseClient){publicHistoryError='Supabase ist nicht initialisiert. Bitte Konfiguration und Script-Ladung prüfen.';return null}
+ if(!force&&publicHistoryCache&&Date.now()-publicHistoryCacheAt<15000)return publicHistoryCache;
+ if(!force&&publicHistoryRequest)return publicHistoryRequest;
+ publicHistoryError='';
+ publicHistoryRequest=(async()=>{
+  try{
+   const query=supabaseClient.from('matches').select('*').order('created_at',{ascending:false}).limit(500);
+   const timeout=new Promise((_,reject)=>setTimeout(()=>reject(new Error('Zeitüberschreitung beim Laden der öffentlichen Bestenliste.')),10000));
+   const {data,error}=await Promise.race([query,timeout]);
+   if(error)throw error;
+   const rows=(data||[]).map(row=>({id:row.id,date:row.created_at,players:(row.match_data||[]).map((p,i)=>({...p,name:p.name||(i===0?row.player_one:row.player_two),rating:Number(p.rating??(i===0?row.player_one_rating:row.player_two_rating))})),winner:row.winner,score:[row.player_one_rating,row.player_two_rating],mode:row.mode||'Classic',source:'public'}));
+   publicHistoryCache=rows;publicHistoryCacheAt=Date.now();return rows;
+  }catch(e){publicHistoryError=e.message||'Unbekannter Datenbankfehler';console.error('Öffentliche Spiele konnten nicht geladen werden:',publicHistoryError);return null}
+  finally{publicHistoryRequest=null}
+ })();
+ return publicHistoryRequest;
 }
 function aggregate(h){
  const map={};
@@ -155,13 +166,27 @@ function aggregate(h){
 function scopeTabs(scope,kind){return `<div class="case-choice"><button class="quiet-action ${scope==='local'?'active':''}" id="${kind}Local">LOKAL</button><button class="quiet-action ${scope==='public'?'active':''}" id="${kind}Public" ${!supabaseClient?'disabled title="Supabase ist noch nicht eingerichtet"':''}>ÖFFENTLICH</button></div>`}
 function filterSelect(id,value){return `<div class="field filter-field"><label for="${id}">Spielmodus</label><select id="${id}">${LEADERBOARD_FILTERS.map(x=>`<option value="${esc(x)}" ${x===value?'selected':''}>${esc(x)}</option>`).join('')}</select></div>`}
 async function renderRanking(){
- const h=rankingScope==='public'?await fetchPublicHistory():getHistory();
+ const requestScope=rankingScope,requestFilter=rankingFilter;
+ if(requestScope==='public'){
+  app.innerHTML=`<div class="section-head"><div><div class="eyebrow">HALL OF FAME</div><h1>Bestenliste</h1><p class="subtle">Sortiert nach der durchschnittlichen Bewertung. Gleiche Durchschnitte teilen sich denselben Platz.</p></div></div>${scopeTabs(rankingScope,'rank')}<div class="empty"><b>Öffentliche Bestenliste wird geladen …</b>Bitte einen Moment warten.</div>`;
+  const result=await fetchPublicHistory();
+  if(rankingScope!==requestScope||rankingFilter!==requestFilter)return;
+  if(result===null){
+   app.innerHTML=`<div class="section-head"><div><div class="eyebrow">HALL OF FAME</div><h1>Bestenliste</h1><p class="subtle">Öffentliche Matches</p></div></div>${scopeTabs(rankingScope,'rank')}<div class="empty"><b>Öffentliche Daten konnten nicht geladen werden</b>${esc(publicHistoryError||'Bitte später erneut versuchen.')}</div><button class="quiet-action" id="rankRetry">ERNEUT VERSUCHEN</button>`;
+   wireRankingScope();document.getElementById('rankRetry').onclick=()=>{publicHistoryCache=null;publicHistoryCacheAt=0;renderRanking()};return;
+  }
+ }
+ const h=rankingScope==='public'?publicHistoryCache:getHistory();
  const rows=aggregate(filterMatches(h||[],rankingFilter));
  let place=0,lastAverage=null;
  const ranked=rows.map((p,i)=>{if(lastAverage===null||Math.abs(lastAverage-p.average)>1e-9)place=i+1;lastAverage=p.average;return {...p,place}});
- app.innerHTML=`<div class="section-head"><div><div class="eyebrow">HALL OF FAME</div><h1>Bestenliste</h1><p class="subtle">Sortiert nach der durchschnittlichen Bewertung. Gleiche Durchschnitte teilen sich denselben Platz.</p></div><span class="top-pill">${ranked.length} SPIELER</span></div>${scopeTabs(rankingScope,'rank')}${filterSelect('rankingFilter',rankingFilter)}${ranked.length?`<div class="ranking-list">${ranked.map(p=>`<div class="rank-item"><div class="rank-left"><div class="rank-num">${String(p.place).padStart(2,'0')}</div><div><strong>${esc(p.name)}</strong><small>${p.games} ${p.games===1?'Spiel':'Spiele'} · ${p.wins} Siege</small></div></div><div style="text-align:right"><div class="score">${p.average.toFixed(2).replace('.',',')}/10</div><small>${p.total} Gesamtpunkte</small></div></div>`).join('')}</div>`:`<div class="empty"><b>Noch keine Einträge</b>${rankingScope==='public'?'Öffentliche Spiele erscheinen hier, sobald die gemeinsame Datenbank eingerichtet und Matches veröffentlicht sind.':'Spielt ein Match mit einer Bewertung, um die Bestenliste zu füllen.'}</div>`}<p class="notice" style="margin-top:14px">${rankingScope==='public'?'Öffentliche Bestenliste: abgeschlossene, veröffentlichte Matches.':'Lokale Bestenliste: abgeschlossene Matches, die in diesem Browser gespeichert sind.'} Weitere Spiele werden nicht in die Bestenliste aufgenommen.</p>`;
- document.getElementById('rankLocal').onclick=()=>{rankingScope='local';renderRanking()};const pub=document.getElementById('rankPublic');if(pub)pub.onclick=()=>{if(supabaseClient){rankingScope='public';renderRanking()}};
+ app.innerHTML=`<div class="section-head"><div><div class="eyebrow">HALL OF FAME</div><h1>Bestenliste</h1><p class="subtle">Sortiert nach der durchschnittlichen Bewertung. Gleiche Durchschnitte teilen sich denselben Platz.</p></div><span class="top-pill">${ranked.length} SPIELER</span></div>${scopeTabs(rankingScope,'rank')}${filterSelect('rankingFilter',rankingFilter)}${ranked.length?`<div class="ranking-list">${ranked.map(p=>`<div class="rank-item"><div class="rank-left"><div class="rank-num">${String(p.place).padStart(2,'0')}</div><div><strong>${esc(p.name)}</strong><small>${p.games} ${p.games===1?'Spiel':'Spiele'} · ${p.wins} Siege</small></div></div><div style="text-align:right"><div class="score">${p.average.toFixed(2).replace('.',',')}/10</div><small>${p.total} Gesamtpunkte</small></div></div>`).join('')}</div>`:`<div class="empty"><b>Noch keine Einträge</b>${rankingScope==='public'?'In Supabase sind aktuell keine passenden veröffentlichten Matches vorhanden.':'Spielt ein Match mit einer Bewertung, um die Bestenliste zu füllen.'}</div>`}<p class="notice" style="margin-top:14px">${rankingScope==='public'?'Öffentliche Bestenliste: abgeschlossene, veröffentlichte Matches.':'Lokale Bestenliste: abgeschlossene Matches, die in diesem Browser gespeichert sind.'} Weitere Spiele werden nicht in die Bestenliste aufgenommen.</p>`;
+ wireRankingScope();
  document.getElementById('rankingFilter').onchange=e=>{rankingFilter=e.target.value;renderRanking()};
+}
+function wireRankingScope(){
+ const local=document.getElementById('rankLocal');if(local)local.onclick=()=>{rankingScope='local';renderRanking()};
+ const pub=document.getElementById('rankPublic');if(pub)pub.onclick=()=>{if(supabaseClient){rankingScope='public';renderRanking()}};
 }
 async function renderHistory(){
  const h=historyScope==='public'?(await fetchPublicHistory()||[]):getHistory();
