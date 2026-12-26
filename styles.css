@@ -803,3 +803,16 @@ body.auction-view .soon{color:#e5c27b;border-color:#e5c27b77}
 .mode-layout>.mode-card.primary .big-number{font-size:100px;right:18px;bottom:-22px}
 @media(max-width:760px){.mode-layout{--classic-card-height:210px}}
 @media(max-width:420px){.mode-layout{--classic-card-height:195px}.mode-layout>.mode-card.primary{padding:17px}}
+
+
+/* Korrektur: Nur die Classic-Kachel kompakter machen; Christmas behält seine eigene Höhe. */
+.mode-layout>.mode-card.primary{height:220px!important;min-height:220px!important}
+.mode-layout>.christmas-mode{height:276px!important;min-height:276px!important}
+@media(max-width:760px){
+  .mode-layout>.mode-card.primary{height:210px!important;min-height:210px!important}
+  .mode-layout>.christmas-mode{height:249px!important;min-height:249px!important}
+}
+@media(max-width:420px){
+  .mode-layout>.mode-card.primary{height:195px!important;min-height:195px!important}
+  .mode-layout>.christmas-mode{height:217.5px!important;min-height:217.5px!important}
+}
