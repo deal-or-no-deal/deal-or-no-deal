@@ -1033,3 +1033,12 @@ body[data-event="halloween"] .case-number{font-size:22px}
 .mode-layout>.seasonal-event-card{height:auto!important;min-height:245px!important;align-self:stretch;overflow:visible;padding-bottom:18px}
 .mode-layout>.seasonal-event-card .mode-start{display:inline-flex!important;visibility:visible!important;opacity:1!important;position:relative;z-index:3;margin-top:12px}
 @media(max-width:760px){.mode-layout>.seasonal-event-card{min-height:245px!important;height:auto!important}}
+
+
+/* Valentinstag-Test: die Startseite erhält ebenfalls rosa Akzente statt der Classic-Grün-Outlines. */
+body:has(#eventTestSelect) .mode-layout>.mode-card,
+body:has(#eventTestSelect) .mode-layout>.mini-mode{border-color:#f18aaa70!important}
+body:has(#eventTestSelect) .mode-layout>.mode-card.primary{background:linear-gradient(135deg,#38212c,#1b171d 78%)!important}
+body:has(#eventTestSelect) .mode-layout>.mode-card.primary:after{border-color:#f18aaa24;box-shadow:0 0 0 22px #f18aaa0b,0 0 0 44px #f18aaa07}
+body:has(#eventTestSelect) .mode-tag{border-color:#f18aaa70!important;color:#f5a6bf!important}
+body:has(#eventTestSelect) .mode-layout>.mode-card .primary-action{background:linear-gradient(110deg,#f4a6bf,#d96f98)!important;border-color:#ffc1d4!important;color:#28131c!important}
