@@ -1077,3 +1077,9 @@ body.event-active .case-choice input{accent-color:var(--event-accent)!important}
 /* Christmas Edition behält bewusst das ursprüngliche rot-goldene EVENT-Badge. */
 .seasonal-event-card.christmas-mode .christmas-new,
 .christmas-mode .christmas-new{color:#fff4d5!important;border-color:#e4c47a!important;background:linear-gradient(90deg,#9c292d,#d29b43)!important;box-shadow:0 0 18px #e8c87955!important}
+
+
+/* Schieberegler übernehmen in jedem saisonalen Event dessen Akzentfarbe. */
+body.event-active input[type="range"],
+body.event-active .rating-card input{accent-color:var(--event-accent)!important}
+body.event-active .rating-value{color:var(--event-accent)!important}
