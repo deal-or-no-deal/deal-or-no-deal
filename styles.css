@@ -1016,3 +1016,14 @@ body[data-event="halloween"] .case{border-radius:48% 48% 42% 42%/36% 36% 54% 54%
 body[data-event="halloween"] .case:before{inset:10px 12px 8px;border-radius:48% 48% 42% 42%/36% 36% 54% 54%;border-color:#f6bd7655}
 body[data-event="halloween"] .case-art{font-size:54px;margin:9px 0 1px}
 body[data-event="halloween"] .case-number{font-size:22px}
+
+
+/* Startseite: Classic bleibt hervorgehoben, ohne die erste Kachelreihe unnötig aufzuziehen. */
+@media(min-width:761px){
+ .mode-layout>.mode-card.primary{height:220px!important;min-height:220px!important}
+ .mode-layout>.christmas-mode{height:205px!important;min-height:205px!important}
+}
+@media(max-width:760px){
+ .mode-layout>.mode-card.primary{height:230px!important;min-height:230px!important}
+ .mode-layout>.christmas-mode{height:220px!important;min-height:220px!important}
+}
