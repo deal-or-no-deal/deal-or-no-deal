@@ -1009,3 +1009,10 @@ body[data-event="nationalteams"]{--event-accent:#83baff;--event-accent-deep:#467
 .event-nationalteams{--event-accent:#83baff;--event-border:#83baff70;--event-soft:#83baff18;border-color:#83baff88;background:radial-gradient(circle at 88% 12%,#83baff2b,transparent 42%),linear-gradient(145deg,#203149,#151b22)}
 .event-nationalteams .soon{color:#83baff;border-color:#83baff70}
 .event-nationalteams .countdown-unit{border-color:#83baff70;background:#83baff18}
+
+
+/* Halloween: Die Mystery-Koffer werden optisch zu Kürbissen */
+body[data-event="halloween"] .case{border-radius:48% 48% 42% 42%/36% 36% 54% 54%;background:radial-gradient(ellipse at 50% 35%,#9a552b,#542a1b 76%);border:2px solid #ed984b;box-shadow:inset 0 0 0 5px #ed984b16,0 12px 25px #0006}
+body[data-event="halloween"] .case:before{inset:10px 12px 8px;border-radius:48% 48% 42% 42%/36% 36% 54% 54%;border-color:#f6bd7655}
+body[data-event="halloween"] .case-art{font-size:54px;margin:9px 0 1px}
+body[data-event="halloween"] .case-number{font-size:22px}
