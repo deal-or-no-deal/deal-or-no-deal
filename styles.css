@@ -1027,3 +1027,9 @@ body[data-event="halloween"] .case-number{font-size:22px}
  .mode-layout>.mode-card.primary{height:230px!important;min-height:230px!important}
  .mode-layout>.christmas-mode{height:220px!important;min-height:220px!important}
 }
+
+
+/* Saison-Event-Kachel: Countdown und Start-Button müssen vollständig sichtbar sein. */
+.mode-layout>.seasonal-event-card{height:auto!important;min-height:245px!important;align-self:stretch;overflow:visible;padding-bottom:18px}
+.mode-layout>.seasonal-event-card .mode-start{display:inline-flex!important;visibility:visible!important;opacity:1!important;position:relative;z-index:3;margin-top:12px}
+@media(max-width:760px){.mode-layout>.seasonal-event-card{min-height:245px!important;height:auto!important}}
