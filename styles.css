@@ -1083,3 +1083,38 @@ body.event-active .case-choice input{accent-color:var(--event-accent)!important}
 body.event-active input[type="range"],
 body.event-active .rating-card input{accent-color:var(--event-accent)!important}
 body.event-active .rating-value{color:var(--event-accent)!important}
+
+
+/* Vollständige Event-Farbvererbung: ersetzt auch globale Classic-Grünvariablen in allen Spiel- und Setup-Ansichten. */
+body.event-active{
+ --green:var(--event-accent);
+ --green2:var(--event-accent-deep);
+ --line:var(--event-border);
+}
+body.event-active .field,
+body.event-active .field input,
+body.event-active .field select,
+body.event-active .field textarea,
+body.event-active input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+body.event-active select,
+body.event-active textarea,
+body.event-active .connection-choice,
+body.event-active .case-choice,
+body.event-active .code-select-grid .field,
+body.event-active .code-name-field,
+body.event-active .team-rules,
+body.event-active .panel,
+body.event-active .shirt-card,
+body.event-active .rating-card,
+body.event-active .reveal-box{
+ border-color:var(--event-border)!important;
+}
+body.event-active input:focus,
+body.event-active select:focus,
+body.event-active textarea:focus{
+ border-color:var(--event-accent)!important;
+ box-shadow:0 0 0 3px var(--event-glow)!important;
+}
+body.event-active input[type="checkbox"],
+body.event-active input[type="radio"],
+body.event-active input[type="range"]{accent-color:var(--event-accent)!important}
