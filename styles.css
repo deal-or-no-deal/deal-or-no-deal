@@ -1025,12 +1025,6 @@ body[data-event="halloween"] .case-number{font-size:22px}
 
 
 /* Valentinstag-Test: die Startseite erhält ebenfalls rosa Akzente statt der Classic-Grün-Outlines. */
-body:has(#eventTestSelect) .mode-layout>.mode-card,
-body:has(#eventTestSelect) .mode-layout>.mini-mode{border-color:#f18aaa70!important}
-body:has(#eventTestSelect) .mode-layout>.mode-card.primary{background:linear-gradient(135deg,#38212c,#1b171d 78%)!important}
-body:has(#eventTestSelect) .mode-layout>.mode-card.primary:after{border-color:#f18aaa24;box-shadow:0 0 0 22px #f18aaa0b,0 0 0 44px #f18aaa07}
-body:has(#eventTestSelect) .mode-tag{border-color:#f18aaa70!important;color:#f5a6bf!important}
-body:has(#eventTestSelect) .mode-layout>.mode-card .primary-action{background:linear-gradient(110deg,#f4a6bf,#d96f98)!important;border-color:#ffc1d4!important;color:#28131c!important}
 
 
 /* Valentine-Ingame: Koffer und Innenrahmen ausdrücklich rosa statt Classic-Grün. */
@@ -1054,3 +1048,15 @@ body.event-active .connection-choice:hover{border-color:var(--event-accent)!impo
 
 /* EVENT-Badge auf saisonalen Kacheln nutzt die jeweilige Event-Farbpalette statt Christmas-Gold/Rot. */
 .seasonal-event-card .christmas-new{color:#fff!important;border-color:var(--event-border)!important;background:linear-gradient(100deg,var(--event-accent-deep,var(--event-accent)),var(--event-accent))!important;box-shadow:0 0 18px var(--event-glow)!important}
+
+
+/* EVENT-Badge: feste, passende Farben je Event (unabhängig von Christmas-Standardfarben). */
+.event-valentine .christmas-new{background:linear-gradient(110deg,#f5a8c4,#d86f9a)!important;border-color:#ffc4d8!important;color:#351724!important;box-shadow:0 0 16px #f18aaa35!important}
+.event-carnival .christmas-new{background:linear-gradient(110deg,#f3d77a,#bd8437)!important;border-color:#ffe6a0!important;color:#33220c!important;box-shadow:0 0 16px #e9bd5535!important}
+.event-women .christmas-new{background:linear-gradient(110deg,#e7b5d4,#ad6c9b)!important;border-color:#f4d0e7!important;color:#301a2a!important;box-shadow:0 0 16px #d99bc035!important}
+.event-easter .christmas-new{background:linear-gradient(110deg,#c5e6a8,#78ad78)!important;border-color:#d9f3c5!important;color:#1d2b1d!important;box-shadow:0 0 16px #a8d58d35!important}
+.event-summer .christmas-new{background:linear-gradient(110deg,#ffe18a,#e59a42)!important;border-color:#ffedb7!important;color:#39240b!important;box-shadow:0 0 16px #f0c46b40!important}
+.event-kids .christmas-new{background:linear-gradient(110deg,#a8e8ed,#5caec5)!important;border-color:#c9f6f7!important;color:#123039!important;box-shadow:0 0 16px #83d4df35!important}
+.event-halloween .christmas-new{background:linear-gradient(110deg,#ffb36b,#c45b2d)!important;border-color:#ffd0a1!important;color:#35190d!important;box-shadow:0 0 16px #ed984b40!important}
+.event-newyear .christmas-new{background:linear-gradient(110deg,#c4d2ff,#7488e0)!important;border-color:#e0e7ff!important;color:#1a2040!important;box-shadow:0 0 16px #a9bfff40!important}
+.event-nationalteams .christmas-new{background:linear-gradient(110deg,#a6d6ff,#4e8ecb)!important;border-color:#d2ebff!important;color:#10243a!important}
