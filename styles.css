@@ -789,3 +789,17 @@ body.auction-view .soon{color:#e5c27b;border-color:#e5c27b77}
 
 /* Coming Soon: ursprüngliche Badge-Größe, goldene Hervorhebung bleibt */
 .mode-layout>.mini-mode.locked .soon{padding:5px 9px;font-size:8px;letter-spacing:1.35px;box-shadow:0 0 0 1px #d6a84b18,0 2px 8px #0004}
+
+
+/* Classic-Kachel: weiterhin hervorgehoben, aber kompakter und näher an den übrigen Moduskarten. */
+.mode-layout{--classic-card-height:220px}
+.mode-layout>.mode-card.primary,
+.mode-layout>.christmas-mode{height:var(--classic-card-height)!important;min-height:var(--classic-card-height)!important}
+.mode-layout>.mode-card.primary{padding:22px 24px}
+.mode-layout>.mode-card.primary h2{margin:14px 0 7px;font-size:32px}
+.mode-layout>.mode-card.primary p{margin:0 0 14px;font-size:11px;line-height:1.5}
+.mode-layout>.mode-card.primary .mode-tag{font-size:8px;padding:5px 8px;letter-spacing:1px}
+.mode-layout>.mode-card.primary .primary-action{padding:11px 15px;font-size:11px}
+.mode-layout>.mode-card.primary .big-number{font-size:100px;right:18px;bottom:-22px}
+@media(max-width:760px){.mode-layout{--classic-card-height:210px}}
+@media(max-width:420px){.mode-layout{--classic-card-height:195px}.mode-layout>.mode-card.primary{padding:17px}}
