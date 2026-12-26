@@ -881,3 +881,67 @@ body.shop-view input:not([type=range]),
 body.shop-view textarea{border-color:#9c793a;background:#19160f;color:#fff1d2}
 body.shop-view input[type=range]{accent-color:#d6ad50}
 body.shop-view .score{color:#f0cf79}
+
+
+/* Feinschliff: ruhigere, harmonischere Angebotskarten im Shop */
+body.shop-view .team-offers{gap:14px;margin:26px 0 20px}
+body.shop-view .team-offer{
+ min-height:158px;
+ padding:20px 18px;
+ gap:12px;
+ border:1px solid #9b793d80;
+ border-radius:17px;
+ background:linear-gradient(150deg,#352a1b 0%,#282014 58%,#211b12 100%);
+ box-shadow:inset 0 1px 0 #f6dfa512,0 8px 20px #0003;
+ text-align:left;
+}
+body.shop-view .team-offer:not(:disabled):hover{
+ transform:translateY(-2px);
+ border-color:#d6ad50;
+ background:linear-gradient(150deg,#40311d,#2c2214 70%);
+ box-shadow:inset 0 1px 0 #f6dfa51c,0 12px 24px #0004;
+}
+body.shop-view .team-offer .offer-price{
+ display:inline-flex;
+ align-items:center;
+ width:max-content;
+ padding:5px 11px 6px;
+ border:1px solid #e2bd6b80;
+ border-radius:9px;
+ background:linear-gradient(135deg,#9b742f,#78551f);
+ color:#fff1cf;
+ font-size:27px;
+ line-height:1;
+ letter-spacing:.01em;
+ box-shadow:0 2px 7px #0003,inset 0 1px 0 #fff2;
+}
+body.shop-view .team-offer b{
+ max-width:100%;
+ color:#f3e8d1;
+ font-size:14px;
+ font-weight:700;
+ line-height:1.35;
+}
+body.shop-view .team-offer.sold{opacity:.42;filter:saturate(.65)}
+body.shop-view .team-progress-note{
+ margin:18px auto 8px;
+ color:#b9ad96;
+ letter-spacing:.01em;
+}
+body.shop-view .game-instruction{color:#b9ad96}
+@media(max-width:760px){
+ body.shop-view .team-offers{gap:10px;margin-top:20px}
+ body.shop-view .team-offer{min-height:132px;padding:15px 13px;border-radius:14px;gap:10px}
+ body.shop-view .team-offer .offer-price{font-size:24px;padding:5px 9px}
+ body.shop-view .team-offer b{font-size:13px}
+}
+
+/* Passender Feinschliff für die roten Auktionskarten */
+body.auction-view .team-auction-item{
+ border-color:#a94a4280;
+ background:linear-gradient(145deg,#382421,#21191a 78%);
+ box-shadow:inset 0 1px 0 #f4c8b20c,0 12px 28px #0004;
+}
+body.auction-view .auction-status{color:#d7c2b9}
+body.auction-view .team-budget-row{color:#c4b4ad}
+body.auction-view .team-progress-note{color:#bba9a2}
