@@ -1050,3 +1050,7 @@ body.event-active .connection-choice{border-color:var(--event-border)!important;
 body.event-active .connection-choice.active{border-color:var(--event-accent)!important;background:linear-gradient(145deg,var(--event-panel),#17131a)!important;box-shadow:0 0 0 1px var(--event-border),0 12px 28px var(--event-glow)!important}
 body.event-active .connection-choice strong{color:var(--event-accent)!important}
 body.event-active .connection-choice:hover{border-color:var(--event-accent)!important}
+
+
+/* EVENT-Badge auf saisonalen Kacheln nutzt die jeweilige Event-Farbpalette statt Christmas-Gold/Rot. */
+.seasonal-event-card .christmas-new{color:#fff!important;border-color:var(--event-border)!important;background:linear-gradient(100deg,var(--event-accent-deep,var(--event-accent)),var(--event-accent))!important;box-shadow:0 0 18px var(--event-glow)!important}
