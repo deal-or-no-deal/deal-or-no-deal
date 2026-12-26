@@ -945,3 +945,13 @@ body.auction-view .team-auction-item{
 body.auction-view .auction-status{color:#d7c2b9}
 body.auction-view .team-budget-row{color:#c4b4ad}
 body.auction-view .team-progress-note{color:#bba9a2}
+
+
+/* Der Spielkopf bleibt transparent – kein rechteckiger Hintergrund hinter Runde/Zug */
+body.shop-view .game-top,
+body.auction-view .game-top{
+ background:transparent!important;
+ border:0!important;
+ box-shadow:none!important;
+ border-radius:0!important;
+}
