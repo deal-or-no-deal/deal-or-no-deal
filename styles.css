@@ -816,3 +816,16 @@ body.auction-view .soon{color:#e5c27b;border-color:#e5c27b77}
   .mode-layout>.mode-card.primary{height:195px!important;min-height:195px!important}
   .mode-layout>.christmas-mode{height:217.5px!important;min-height:217.5px!important}
 }
+
+
+/* Finale Kartenproportionen: Classic klar größer, Christmas dazwischen, übrige Modi kompakt. */
+.mode-layout>.mode-card.primary{height:250px!important;min-height:250px!important}
+.mode-layout>.christmas-mode{height:220px!important;min-height:220px!important}
+@media(max-width:760px){
+  .mode-layout>.mode-card.primary{height:235px!important;min-height:235px!important}
+  .mode-layout>.christmas-mode{height:210px!important;min-height:210px!important}
+}
+@media(max-width:420px){
+  .mode-layout>.mode-card.primary{height:225px!important;min-height:225px!important}
+  .mode-layout>.christmas-mode{height:200px!important;min-height:200px!important}
+}
