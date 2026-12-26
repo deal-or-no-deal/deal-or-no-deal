@@ -1042,3 +1042,15 @@ body:has(#eventTestSelect) .mode-layout>.mode-card.primary{background:linear-gra
 body:has(#eventTestSelect) .mode-layout>.mode-card.primary:after{border-color:#f18aaa24;box-shadow:0 0 0 22px #f18aaa0b,0 0 0 44px #f18aaa07}
 body:has(#eventTestSelect) .mode-tag{border-color:#f18aaa70!important;color:#f5a6bf!important}
 body:has(#eventTestSelect) .mode-layout>.mode-card .primary-action{background:linear-gradient(110deg,#f4a6bf,#d96f98)!important;border-color:#ffc1d4!important;color:#28131c!important}
+
+
+/* Valentine-Ingame: Koffer und Innenrahmen ausdrücklich rosa statt Classic-Grün. */
+body.event-active[data-event="valentine"] .case,
+body.event-active[data-event="valentine"] .case.kept{border-color:#f18aaa!important;background:linear-gradient(155deg,#51283d,#24151f)!important;box-shadow:0 8px 24px #f18aaa18,inset 0 0 0 1px #f18aaa20!important}
+body.event-active[data-event="valentine"] .case:before{border-color:#f18aaa88!important}
+body.event-active[data-event="valentine"] .panel,
+body.event-active[data-event="valentine"] .shirt-card,
+body.event-active[data-event="valentine"] .rating-card{border-color:#f18aaa70!important}
+body.event-active[data-event="valentine"] .player-chip,
+body.event-active[data-event="valentine"] .reveal-box{border-color:#f18aaa70!important}
+body.event-active[data-event="valentine"] .progress span.done{background:#f18aaa!important}
