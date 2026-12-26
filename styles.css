@@ -538,7 +538,7 @@ button.connection-choice:hover{border-color:var(--green);transform:translateY(-3
 body.shop-view{background:radial-gradient(ellipse at 50% -18%,#3b321b 0,transparent 55%),#100f0b}
 body.shop-view .ambient-a{background:#d6a63b;opacity:.16}
 body.shop-view .ambient-b{background:#79a83e;opacity:.12}
-body.shop-view .shell{background:linear-gradient(180deg,#d6a63b0b,transparent 55%);border-radius:24px}
+body.shop-view .shell{background:transparent;border-radius:0;box-shadow:none}
 body.shop-view .section-head{padding:22px 24px;border:1px solid #d6a63b55;border-radius:18px;background:linear-gradient(110deg,#3b2d16dd,#17170fdd);box-shadow:0 12px 40px #0005}
 body.shop-view .section-head .eyebrow{color:#e5c27b}
 body.shop-view .section-head h1{color:#ffe6ad;text-shadow:0 3px 22px #e5a92a30}
@@ -549,7 +549,7 @@ body.shop-view .soon{color:#f2d89e;border-color:#e5c27b77}
 body.auction-view{background:radial-gradient(ellipse at 50% -18%,#3a2421 0,transparent 55%),#0d1011}
 body.auction-view .ambient-a{background:#e5c27b;opacity:.12}
 body.auction-view .ambient-b{background:#c33d35;opacity:.18}
-body.auction-view .shell{background:linear-gradient(180deg,#b73a2a0a,transparent 55%);border-radius:24px}
+body.auction-view .shell{background:transparent;border-radius:0;box-shadow:none}
 body.auction-view .section-head{padding:22px 24px;border:1px solid #b98b4c66;border-radius:18px;background:linear-gradient(110deg,#29201c,#151719 78%);box-shadow:0 12px 40px #0006}
 body.auction-view .section-head .eyebrow{color:#e5c27b}
 body.auction-view .section-head h1{color:#f5e7d0;text-shadow:0 3px 22px #d5a35b28}
