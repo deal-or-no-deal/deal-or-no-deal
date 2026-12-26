@@ -995,3 +995,17 @@ body[data-event="nationalteams"]{--event-accent:#83baff;--event-accent-deep:#467
 .event-valentine .countdown-unit,.event-carnival .countdown-unit,.event-women .countdown-unit,.event-easter .countdown-unit,.event-summer .countdown-unit,.event-kids .countdown-unit,.event-halloween .countdown-unit,.event-newyear .countdown-unit{border-color:var(--event-border);background:var(--event-soft)}
 .event-valentine .countdown-unit b,.event-carnival .countdown-unit b,.event-women .countdown-unit b,.event-easter .countdown-unit b,.event-summer .countdown-unit b,.event-kids .countdown-unit b,.event-halloween .countdown-unit b,.event-newyear .countdown-unit b{color:#fff}
 @media(max-width:760px){body.event-active .case-art,body.christmas-active .case-art{font-size:30px}}
+
+
+/* Event-Farben auch auf der Startseiten-Kachel verfügbar */
+.event-valentine{--event-accent:#f18aaa;--event-border:#f18aaa66;--event-soft:#f18aaa18}
+.event-carnival{--event-accent:#e9bd55;--event-border:#e9bd5570;--event-soft:#e9bd5518}
+.event-women{--event-accent:#d99bc0;--event-border:#d99bc066;--event-soft:#d99bc018}
+.event-easter{--event-accent:#a8d58d;--event-border:#a8d58d66;--event-soft:#a8d58d18}
+.event-summer{--event-accent:#f0c46b;--event-border:#f0c46b66;--event-soft:#f0c46b18}
+.event-kids{--event-accent:#83d4df;--event-border:#83d4df66;--event-soft:#83d4df18}
+.event-halloween{--event-accent:#ed984b;--event-border:#ed984b70;--event-soft:#ed984b18}
+.event-newyear{--event-accent:#a9bfff;--event-border:#a9bfff70;--event-soft:#a9bfff18}
+.event-nationalteams{--event-accent:#83baff;--event-border:#83baff70;--event-soft:#83baff18;border-color:#83baff88;background:radial-gradient(circle at 88% 12%,#83baff2b,transparent 42%),linear-gradient(145deg,#203149,#151b22)}
+.event-nationalteams .soon{color:#83baff;border-color:#83baff70}
+.event-nationalteams .countdown-unit{border-color:#83baff70;background:#83baff18}
