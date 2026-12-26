@@ -1060,3 +1060,15 @@ body.event-active .connection-choice:hover{border-color:var(--event-accent)!impo
 .event-halloween .christmas-new{background:linear-gradient(110deg,#ffb36b,#c45b2d)!important;border-color:#ffd0a1!important;color:#35190d!important;box-shadow:0 0 16px #ed984b40!important}
 .event-newyear .christmas-new{background:linear-gradient(110deg,#c4d2ff,#7488e0)!important;border-color:#e0e7ff!important;color:#1a2040!important;box-shadow:0 0 16px #a9bfff40!important}
 .event-nationalteams .christmas-new{background:linear-gradient(110deg,#a6d6ff,#4e8ecb)!important;border-color:#d2ebff!important;color:#10243a!important}
+
+
+/* Spielername-Eingabefelder und weitere Setup-Formulare übernehmen die Eventfarbe statt --line/--green. */
+body.event-active .field input,
+body.event-active .field select,
+body.event-active .field textarea,
+body.event-active .code-name-field input{border-color:var(--event-border)!important;box-shadow:none}
+body.event-active .field input:focus,
+body.event-active .field select:focus,
+body.event-active .field textarea:focus,
+body.event-active .code-name-field input:focus{border-color:var(--event-accent)!important;box-shadow:0 0 0 3px var(--event-glow)!important}
+body.event-active .case-choice input{accent-color:var(--event-accent)!important}
