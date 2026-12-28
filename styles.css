@@ -1157,3 +1157,32 @@ body.event-active input[type="range"]{accent-color:var(--event-accent)!important
  .mode-layout>.event-newyear{grid-column:1;grid-row:auto}
 }
 
+/* Final match: New Year card mirrors Christmas dimensions at every breakpoint. */
+.mode-layout>.event-newyear{
+ grid-column:3!important;grid-row:1!important;
+ height:290px!important;min-height:290px!important;
+ padding:21px!important;
+ display:flex!important;flex-direction:column;align-items:flex-start;
+}
+.mode-layout>.event-newyear .mini-icon{font-size:25px!important;line-height:1.1;margin-bottom:3px}
+.mode-layout>.event-newyear h3{
+ font-size:29px!important;line-height:1.05;margin:12px 0 7px;
+}
+.mode-layout>.event-newyear p{font-size:12px!important;line-height:1.5;margin:0}
+.mode-layout>.event-newyear .mode-start{
+ margin-top:auto!important;padding:11px 14px!important;font-size:11px!important;
+}
+@media(max-width:760px){
+ .mode-layout>.event-newyear{
+  grid-column:1 / -1!important;grid-row:2!important;
+  height:260px!important;min-height:260px!important;
+ }
+ .mode-layout>.event-newyear h3{font-size:27px!important}
+}
+@media(max-width:420px){
+ .mode-layout>.event-newyear{
+  grid-column:1!important;grid-row:auto!important;
+  height:245px!important;min-height:245px!important;
+ }
+}
+
