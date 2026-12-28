@@ -1129,3 +1129,32 @@ body.event-active input[type="range"]{accent-color:var(--event-accent)!important
  }
 }
 
+/* New Year übernimmt dieselben festen Kachel-Proportionen wie Christmas.
+   Diese Regel steht bewusst nach den allgemeinen Seasonal-Card-Regeln. */
+.mode-layout>.seasonal-event-card.event-newyear{
+ height:var(--classic-card-height)!important;
+ min-height:var(--classic-card-height)!important;
+ box-sizing:border-box!important;
+ padding:20px!important;
+}
+.mode-layout>.seasonal-event-card.event-newyear h3{
+ font-size:22px!important;
+ line-height:1.05!important;
+ letter-spacing:-.35px!important;
+}
+@media(min-width:761px){
+ .mode-layout>.seasonal-event-card.event-newyear h3{white-space:nowrap!important}
+}
+@media(max-width:760px){
+ .mode-layout>.seasonal-event-card.event-newyear{
+  height:260px!important;min-height:260px!important;
+ }
+ .mode-layout>.seasonal-event-card.event-newyear h3{font-size:25px!important;white-space:normal!important}
+}
+@media(max-width:420px){
+ .mode-layout>.seasonal-event-card.event-newyear{
+  height:245px!important;min-height:245px!important;
+ }
+ .mode-layout>.seasonal-event-card.event-newyear h3{font-size:25px!important}
+}
+
