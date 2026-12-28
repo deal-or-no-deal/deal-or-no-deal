@@ -990,7 +990,7 @@ body[data-event="nationalteams"]{--event-accent:#83baff;--event-accent-deep:#467
 .event-summer{border-color:#f0c46b88;background:radial-gradient(circle at 88% 12%,#f0c46b30,transparent 42%),linear-gradient(145deg,#42321e,#1b1915)}
 .event-kids{border-color:#83d4df88;background:radial-gradient(circle at 88% 12%,#83d4df2b,transparent 42%),linear-gradient(145deg,#20383d,#151b1e)}
 .event-halloween{border-color:#ed984b99;background:radial-gradient(circle at 88% 12%,#ed984b30,transparent 42%),linear-gradient(145deg,#422719,#1b1715)}
-.event-newyear{border-color:#a9bfff99;background:radial-gradient(circle at 88% 12%,#a9bfff30,transparent 42%),linear-gradient(145deg,#252b49,#171923)}
+.event-newyear{border-color:#c5d1e5aa;background:radial-gradient(circle at 88% 12%,#dce5f52b,transparent 42%),linear-gradient(112deg,#172b43 0%,#203a57 49%,#343344 100%)}
 .event-valentine .soon,.event-carnival .soon,.event-women .soon,.event-easter .soon,.event-summer .soon,.event-kids .soon,.event-halloween .soon,.event-newyear .soon{color:var(--event-accent);border-color:var(--event-border)}
 .event-valentine .countdown-unit,.event-carnival .countdown-unit,.event-women .countdown-unit,.event-easter .countdown-unit,.event-summer .countdown-unit,.event-kids .countdown-unit,.event-halloween .countdown-unit,.event-newyear .countdown-unit{border-color:var(--event-border);background:var(--event-soft)}
 .event-valentine .countdown-unit b,.event-carnival .countdown-unit b,.event-women .countdown-unit b,.event-easter .countdown-unit b,.event-summer .countdown-unit b,.event-kids .countdown-unit b,.event-halloween .countdown-unit b,.event-newyear .countdown-unit b{color:#fff}
