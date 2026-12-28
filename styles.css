@@ -1148,3 +1148,12 @@ body.event-active input[type="range"]{accent-color:var(--event-accent)!important
  .mode-layout>.event-newyear{height:245px!important;min-height:245px!important}
 }
 
+/* New Year übernimmt auch die feste Position der Christmas-Eventkachel. */
+.mode-layout>.event-newyear{grid-column:3;grid-row:1}
+@media(max-width:760px){
+ .mode-layout>.event-newyear{grid-column:2;grid-row:2}
+}
+@media(max-width:420px){
+ .mode-layout>.event-newyear{grid-column:1;grid-row:auto}
+}
+
