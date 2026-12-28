@@ -1186,3 +1186,70 @@ body.event-active input[type="range"]{accent-color:var(--event-accent)!important
  }
 }
 
+/* New Year: match the internal content proportions of the Christmas tile. */
+.mode-layout>.event-newyear{
+ gap:0;
+}
+.mode-layout>.event-newyear>.mini-icon{
+ display:inline-block;
+ font-size:25px!important;
+ line-height:1.1;
+ margin:0 0 3px;
+}
+.mode-layout>.event-newyear>.christmas-new{
+ position:absolute;
+ right:10px;
+ top:10px;
+}
+.mode-layout>.event-newyear>h3{
+ color:#fff1cf;
+ font-size:29px!important;
+ line-height:1.05;
+ margin:12px 0 7px;
+}
+.mode-layout>.event-newyear>p{
+ color:var(--muted);
+ font-size:12px!important;
+ line-height:1.5;
+ margin:0;
+ max-width:none;
+}
+.mode-layout>.event-newyear>.seasonal-countdown{
+ display:grid;
+ grid-template-columns:repeat(4,minmax(0,1fr));
+ gap:7px;
+ width:min(100%,330px);
+ max-width:330px;
+ margin:13px 0 0;
+ padding:0;
+ border:0;
+ background:transparent;
+}
+.mode-layout>.event-newyear .countdown-unit{
+ min-width:0;
+ padding:8px 5px 7px;
+ border:1px solid #a9bfff70;
+ border-radius:9px;
+ background:#a9bfff18;
+}
+.mode-layout>.event-newyear .countdown-unit b{
+ font:800 21px/.95 'Barlow Condensed';
+ color:#fff;
+}
+.mode-layout>.event-newyear .countdown-unit small{
+ margin-top:5px;
+ font:800 7px/1 'DM Sans';
+ letter-spacing:1.2px;
+ color:#d9c18d;
+}
+.mode-layout>.event-newyear>.mode-start{
+ align-self:flex-start;
+ margin:13px 0 0!important;
+ padding:11px 14px!important;
+ font-size:11px!important;
+}
+@media(max-width:760px){
+ .mode-layout>.event-newyear>h3{font-size:27px!important}
+ .mode-layout>.event-newyear>.seasonal-countdown{width:min(100%,330px)}
+}
+
