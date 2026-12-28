@@ -1075,8 +1075,8 @@ body.event-active .case-choice input{accent-color:var(--event-accent)!important}
 
 
 /* Christmas Edition behält bewusst das ursprüngliche rot-goldene EVENT-Badge. */
-.seasonal-event-card.christmas-mode .christmas-new,
-.christmas-mode .christmas-new{color:#fff4d5!important;border-color:#e4c47a!important;background:linear-gradient(90deg,#9c292d,#d29b43)!important;box-shadow:0 0 18px #e8c87955!important}
+.seasonal-event-card.christmas-mode:not(.event-newyear) .christmas-new,
+.christmas-mode:not(.event-newyear) .christmas-new{color:#fff4d5!important;border-color:#e4c47a!important;background:linear-gradient(90deg,#9c292d,#d29b43)!important;box-shadow:0 0 18px #e8c87955!important}
 
 
 /* Schieberegler übernehmen in jedem saisonalen Event dessen Akzentfarbe. */
@@ -1160,7 +1160,7 @@ body.event-active input[type="range"]{accent-color:var(--event-accent)!important
 /* Final match: New Year card mirrors Christmas dimensions at every breakpoint. */
 .mode-layout>.event-newyear{
  grid-column:3!important;grid-row:1!important;
- height:290px!important;min-height:290px!important;
+ height:var(--classic-card-height)!important;min-height:var(--classic-card-height)!important;
  padding:21px!important;
  display:flex!important;flex-direction:column;align-items:flex-start;
 }
@@ -1174,10 +1174,10 @@ body.event-active input[type="range"]{accent-color:var(--event-accent)!important
 }
 @media(max-width:760px){
  .mode-layout>.event-newyear{
-  grid-column:1 / -1!important;grid-row:2!important;
+  grid-column:2!important;grid-row:2!important;
   height:260px!important;min-height:260px!important;
  }
- .mode-layout>.event-newyear h3{font-size:27px!important}
+ .mode-layout>.event-newyear h3{font-size:25px!important}
 }
 @media(max-width:420px){
  .mode-layout>.event-newyear{
@@ -1253,3 +1253,8 @@ body.event-active input[type="range"]{accent-color:var(--event-accent)!important
  .mode-layout>.event-newyear>.seasonal-countdown{width:min(100%,330px)}
 }
 
+
+/* New Year title stays balanced inside the same event column as Christmas. */
+.mode-layout>.event-newyear h3{font-size:24px!important;line-height:1.05;white-space:nowrap;letter-spacing:-.25px}
+@media(max-width:760px){.mode-layout>.event-newyear h3{font-size:25px!important}}
+@media(max-width:420px){.mode-layout>.event-newyear h3{font-size:27px!important;white-space:normal}}
