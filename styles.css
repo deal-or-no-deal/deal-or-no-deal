@@ -1118,3 +1118,14 @@ body.event-active textarea:focus{
 body.event-active input[type="checkbox"],
 body.event-active input[type="radio"],
 body.event-active input[type="range"]{accent-color:var(--event-accent)!important}
+
+/* Keep the longer New Year heading on one line on desktop, like Christmas. */
+@media(min-width:761px){
+ .mode-layout>.event-newyear h3{
+  font-size:21px!important;
+  line-height:1.05!important;
+  letter-spacing:-.45px!important;
+  white-space:nowrap!important;
+ }
+}
+
