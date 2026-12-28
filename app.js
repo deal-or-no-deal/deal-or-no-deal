@@ -14,7 +14,7 @@ const SEASONAL_MODES={
  Summer:{name:'Summer Edition',description:'Sommerliche Fußball-Designs mit Strand-, Sonnen- und Urlaubsfeeling.',icon:'☀️',caseIcon:'',caseLabel:'MYSTERY CASE',theme:'summer',prompt:'sommerliches Fußball-Sondertrikot mit lebendigen Urlaubs-, Sonnen- und Stranddetails'},
  Kids:{name:'Wer baut das bessere Kindertrikot?',description:'Ein kreatives, fröhliches und kindgerechtes Fußballtrikot.',icon:'⚽',caseIcon:'',caseLabel:'MYSTERY CASE',theme:'kids',prompt:'fröhliches, kindgerechtes Fußballtrikot mit spielerischen, kreativen und altersgerechten Details'},
  Halloween:{name:'Halloween Edition',description:'Ein düster-verspieltes Halloween-Trikot – mit Kürbissen statt normaler Koffer.',icon:'🎃',caseIcon:'🎃',caseLabel:'MYSTERY PUMPKIN',theme:'halloween',prompt:'düster-verspieltes Halloween-Sondertrikot mit Kürbissen, Schatten, Spinnennetzen und gruseligen Details'},
- NewYear:{name:'Silvester / New Year Edition',description:'Das spektakuläre Trikot-Duell mit sechs explosiven Kategorien.',icon:'🎆',caseIcon:'',caseLabel:'MYSTERY CASE',theme:'newyear',prompt:'glanzvolles Silvester- und Neujahrs-Sondertrikot mit Feuerwerk, Countdown- und Feierdetails'}
+ NewYear:{name:'Silvester / New Year Edition',description:'Das spektakuläre Neujahrs-Duell mit sechs explosiven Kategorien.',icon:'🎆',caseIcon:'',caseLabel:'MYSTERY CASE',theme:'newyear',prompt:'glanzvolles Silvester- und Neujahrs-Sondertrikot mit Feuerwerk, Countdown- und Feierdetails'}
 };
 const SEASONAL_CATEGORIES={
  Valentine:[['valentineColors','Farben'],['valentinePatterns','Muster'],['valentineSponsors','Sponsor'],['valentineClubs','Verein'],['valentineMakers','Ausstatter'],['valentineSpecials','Special']],
