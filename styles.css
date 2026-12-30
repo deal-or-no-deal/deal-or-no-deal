@@ -1140,3 +1140,10 @@ body.event-active input[type="range"]{accent-color:var(--event-accent)!important
 @media(min-width:761px){
  .mode-layout>.seasonal-event-card.event-newyear h3{white-space:nowrap!important}
 }
+
+/* Winterjacken Mode */
+.winter-jacket-mode{background:linear-gradient(135deg,#10283a 0%,#263d55 52%,#dce8f2 170%)!important;border:1px solid #9db8d5!important;color:#f4f7fb;box-shadow:inset 0 1px 0 #ffffff20}
+.winter-jacket-mode h3{color:#f4f7fb!important}
+.winter-jacket-mode .mini-icon{filter:drop-shadow(0 2px 8px #dce8f255)}
+.winter-jacket-mode .mode-start{border-color:#9db8d5!important;color:#f4f7fb!important;background:#dce8f20d!important}
+.winter-jacket-mode .mode-start:hover{background:#dce8f225!important;border-color:#e4edf7!important}
