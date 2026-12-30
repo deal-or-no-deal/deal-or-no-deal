@@ -1,0 +1,989 @@
+{
+  "levels": [
+    "Einfach",
+    "Mittel",
+    "Schwer"
+  ],
+  "players": [
+    {
+      "firstName": "Luis",
+      "surname": "Suárez",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Luis",
+      "surname": "Figo",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Luis",
+      "surname": "Díaz",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Luis",
+      "surname": "García",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Luis",
+      "surname": "Fabiano",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Luis",
+      "surname": "Perea",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Diego",
+      "surname": "Maradona",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Diego",
+      "surname": "Costa",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Diego",
+      "surname": "Forlán",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Diego",
+      "surname": "Godín",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Diego",
+      "surname": "Milito",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Diego",
+      "surname": "Simeone",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Andrés",
+      "surname": "Iniesta",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Andrés",
+      "surname": "D'Alessandro",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Andrés",
+      "surname": "Palop",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Andrés",
+      "surname": "Guardado",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Andrés",
+      "surname": "Escobar",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "David",
+      "surname": "Beckham",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "David",
+      "surname": "Villa",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "David",
+      "surname": "Silva",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "David",
+      "surname": "De Gea",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "David",
+      "surname": "Alaba",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "David",
+      "surname": "Luiz",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Thomas",
+      "surname": "Müller",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Thomas",
+      "surname": "Partey",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Thomas",
+      "surname": "Rosický",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Thomas",
+      "surname": "Vermaelen",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Thomas",
+      "surname": "Meunier",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Mohamed",
+      "surname": "Salah",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Mohamed",
+      "surname": "Dahoud",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Mohamed",
+      "surname": "Elneny",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Mohamed",
+      "surname": "Elyounoussi",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Mohamed",
+      "surname": "Kallon",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Gabriel",
+      "surname": "Jesus",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Gabriel",
+      "surname": "Martinelli",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Gabriel",
+      "surname": "Magalhães",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Gabriel",
+      "surname": "Sara",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Gabriel",
+      "surname": "Paulista",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "André",
+      "surname": "Onana",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "André",
+      "surname": "Schürrle",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "André",
+      "surname": "Gomes",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "André",
+      "surname": "Ayew",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "André",
+      "surname": "Silva",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Paolo",
+      "surname": "Maldini",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Paolo",
+      "surname": "Di Canio",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Paolo",
+      "surname": "Rossi",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Paolo",
+      "surname": "Montero",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Paolo",
+      "surname": "Cannavaro",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Dani",
+      "surname": "Olmo",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Dani",
+      "surname": "Carvajal",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Dani",
+      "surname": "Alves",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Dani",
+      "surname": "Parejo",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Dani",
+      "surname": "Ceballos",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Dani",
+      "surname": "Güiza",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Fernando",
+      "surname": "Torres",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Fernando",
+      "surname": "Hierro",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Fernando",
+      "surname": "Morientes",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Fernando",
+      "surname": "Muslera",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Fernando",
+      "surname": "Redondo",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Fernando",
+      "surname": "Gago",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Gianluigi",
+      "surname": "Buffon",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Gianluigi",
+      "surname": "Donnarumma",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Gianluigi",
+      "surname": "Lentini",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Gianluigi",
+      "surname": "Pessotto",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Cristiano",
+      "surname": "Ronaldo",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Cristiano",
+      "surname": "Lucarelli",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Cristiano",
+      "surname": "Doni",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Karim",
+      "surname": "Benzema",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Karim",
+      "surname": "Adeyemi",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Karim",
+      "surname": "Rekik",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Kevin",
+      "surname": "De Bruyne",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Kevin",
+      "surname": "Trapp",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Kevin",
+      "surname": "Groß",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Kevin",
+      "surname": "Nolan",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Bruno",
+      "surname": "Fernandes",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Bruno",
+      "surname": "Guimarães",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Bruno",
+      "surname": "Soriano",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Bruno",
+      "surname": "Alves",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Marco",
+      "surname": "Reus",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Marco",
+      "surname": "Verratti",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Marco",
+      "surname": "Asensio",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Marco",
+      "surname": "Materazzi",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Marco",
+      "surname": "van Basten",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Marco",
+      "surname": "Tardelli",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Mario",
+      "surname": "Götze",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Mario",
+      "surname": "Balotelli",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Mario",
+      "surname": "Mandžukić",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Mario",
+      "surname": "Gómez",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Mario",
+      "surname": "Rui",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Sergio",
+      "surname": "Ramos",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Sergio",
+      "surname": "Busquets",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Sergio",
+      "surname": "Agüero",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Sergio",
+      "surname": "Canales",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Sergio",
+      "surname": "Reguilón",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Sergio",
+      "surname": "Romero",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Carlos",
+      "surname": "Tévez",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Carlos",
+      "surname": "Puyol",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Carlos",
+      "surname": "Valderrama",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Carlos",
+      "surname": "Vela",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Carlos",
+      "surname": "Soler",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Carlos",
+      "surname": "Marchena",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Rafael",
+      "surname": "Leão",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Rafael",
+      "surname": "Márquez",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Rafael",
+      "surname": "van der Vaart",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Rafael",
+      "surname": "Benítez",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Rafael",
+      "surname": "Tolói",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Javier",
+      "surname": "Zanetti",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Javier",
+      "surname": "Mascherano",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Javier",
+      "surname": "Hernández",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Javier",
+      "surname": "Saviola",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Javier",
+      "surname": "Pastore",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Juan",
+      "surname": "Mata",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Juan",
+      "surname": "Cuadrado",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Juan",
+      "surname": "Riquelme",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Juan",
+      "surname": "Bernat",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Juan",
+      "surname": "Foyth",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Nicolas",
+      "surname": "Anelka",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Nicolas",
+      "surname": "Otamendi",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Nicolas",
+      "surname": "Jackson",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Nicolas",
+      "surname": "Pepe",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Nicolas",
+      "surname": "Tagliafico",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Fabio",
+      "surname": "Cannavaro",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Fabio",
+      "surname": "Quagliarella",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Fabio",
+      "surname": "Capello",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Fabio",
+      "surname": "Coentrão",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Fabio",
+      "surname": "Grosso",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Victor",
+      "surname": "Valdés",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Victor",
+      "surname": "Osimhen",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Victor",
+      "surname": "Lindelöf",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Victor",
+      "surname": "Moses",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Victor",
+      "surname": "Wanyama",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Peter",
+      "surname": "Čech",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Peter",
+      "surname": "Schmeichel",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Peter",
+      "surname": "Crouch",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Peter",
+      "surname": "Beardsley",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Peter",
+      "surname": "Odemwingie",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Iker",
+      "surname": "Casillas",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Iker",
+      "surname": "Muniain",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Iker",
+      "surname": "Bravo",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Mikel",
+      "surname": "Arteta",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Mikel",
+      "surname": "Merino",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Mikel",
+      "surname": "Oyarzabal",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Mikel",
+      "surname": "John Obi Mikel",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Mikel",
+      "surname": "San José",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Alex",
+      "surname": "Oxlade-Chamberlain",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Alex",
+      "surname": "Sandro",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Alex",
+      "surname": "Telles",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Alex",
+      "surname": "Iwobi",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Alex",
+      "surname": "Song",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "João",
+      "surname": "Félix",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "João",
+      "surname": "Cancelo",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "João",
+      "surname": "Palhinha",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "João",
+      "surname": "Moutinho",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "João",
+      "surname": "Neves",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Lucas",
+      "surname": "Hernández",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Lucas",
+      "surname": "Moura",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Lucas",
+      "surname": "Paquetá",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Lucas",
+      "surname": "Digne",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Lucas",
+      "surname": "Leiva",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Lucas",
+      "surname": "Torreira",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Alexis",
+      "surname": "Sánchez",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Alexis",
+      "surname": "Mac Allister",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Alexis",
+      "surname": "Saelemaekers",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Ángel",
+      "surname": "Di María",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Ángel",
+      "surname": "Correa",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Ángel",
+      "surname": "Gomes",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Ángel",
+      "surname": "Lafita",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Roberto",
+      "surname": "Carlos",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Roberto",
+      "surname": "Firmino",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Roberto",
+      "surname": "Baggio",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Roberto",
+      "surname": "Mancini",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Roberto",
+      "surname": "Soldado",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Roberto",
+      "surname": "Donadoni",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Frank",
+      "surname": "Lampard",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Frank",
+      "surname": "Rijkaard",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Frank",
+      "surname": "De Boer",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Frank",
+      "surname": "Leboeuf",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Frank",
+      "surname": "Swift",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Paul",
+      "surname": "Scholes",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Paul",
+      "surname": "Pogba",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Paul",
+      "surname": "Gascoigne",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Paul",
+      "surname": "Ince",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Paul",
+      "surname": "Breitner",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Eric",
+      "surname": "Cantona",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Eric",
+      "surname": "Abidal",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Eric",
+      "surname": "Bailly",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Eric",
+      "surname": "Lamela",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Ronaldo",
+      "surname": "Nazário",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Ronaldo",
+      "surname": "de Assis Moreira",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Ronaldo",
+      "surname": "Vieira",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Franck",
+      "surname": "Ribéry",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Franck",
+      "surname": "Kessié",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Franck",
+      "surname": "Queudrue",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Wayne",
+      "surname": "Rooney",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Wayne",
+      "surname": "Bridge",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Wayne",
+      "surname": "Hennessey",
+      "difficulty": "Schwer"
+    }
+  ]
+}
