@@ -367,7 +367,7 @@
     },
     {
       "firstName": "Kevin",
-      "surname": "Groß",
+      "surname": "Großkreutz",
       "difficulty": "Mittel"
     },
     {
@@ -717,13 +717,8 @@
     },
     {
       "firstName": "Mikel",
-      "surname": "John Obi Mikel",
-      "difficulty": "Schwer"
-    },
-    {
-      "firstName": "Mikel",
       "surname": "San José",
-      "difficulty": "Schwer"
+      "difficulty": "Mittel"
     },
     {
       "firstName": "Alex",
@@ -936,19 +931,9 @@
       "difficulty": "Mittel"
     },
     {
-      "firstName": "Eric",
-      "surname": "Lamela",
-      "difficulty": "Schwer"
-    },
-    {
       "firstName": "Ronaldo",
       "surname": "Nazário",
       "difficulty": "Einfach"
-    },
-    {
-      "firstName": "Ronaldo",
-      "surname": "de Assis Moreira",
-      "difficulty": "Mittel"
     },
     {
       "firstName": "Ronaldo",
@@ -983,6 +968,31 @@
     {
       "firstName": "Wayne",
       "surname": "Hennessey",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Ronaldo",
+      "surname": "Guiaro",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Mikel",
+      "surname": "Rico",
+      "difficulty": "Schwer"
+    },
+    {
+      "firstName": "Erik",
+      "surname": "Lamela",
+      "difficulty": "Einfach"
+    },
+    {
+      "firstName": "Erik",
+      "surname": "Pieters",
+      "difficulty": "Mittel"
+    },
+    {
+      "firstName": "Erik",
+      "surname": "Durm",
       "difficulty": "Schwer"
     }
   ]
