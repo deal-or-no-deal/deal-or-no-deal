@@ -1176,3 +1176,10 @@ body.event-active input[type="range"]{accent-color:var(--event-accent)!important
 
 /* MARKTWERT-DRAFT */
 .draft-panel{max-width:820px;margin:0 auto}.draft-rules{margin:18px 0;padding:16px;border:1px solid var(--line);border-radius:16px;background:#ffffff06}.draft-formation{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.draft-formation span,.draft-needs{padding:8px 11px;border:1px solid var(--line);border-radius:10px;font-size:.88rem}.draft-rules ul{padding-left:20px;line-height:1.8}.draft-question{max-width:760px;margin:22px auto;text-align:center}.draft-letter{font-size:clamp(5rem,18vw,9rem);font-weight:950;line-height:1.1;color:var(--green);text-shadow:0 6px 28px #0005;margin:12px 0}.draft-needs{display:inline-block;margin:10px 0 18px}.draft-question form{text-align:left;max-width:520px;margin:0 auto}.draft-picked{display:flex;justify-content:space-between;max-width:760px;margin:0 auto;color:var(--muted)}.draft-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px;margin:22px 0}.draft-result-card h2{margin-top:0}.draft-total{display:block;font-size:clamp(1.7rem,5vw,2.5rem);color:var(--green);margin:8px 0 16px}.draft-roster .history-item{gap:12px}.draft-roster .history-item>strong{white-space:nowrap}.draft-roster small{display:block;color:var(--muted);margin-top:4px}.draft-result-card .history-item{align-items:center}
+
+/* Auf Mobilgeräten steht das aktive Saison-Event direkt unter Classic. */
+@media(max-width:760px){
+ .mode-layout>.mode-card.primary{order:0}
+ .mode-layout>.seasonal-event-card{order:1}
+ .mode-layout>.mini-mode:not(.seasonal-event-card){order:2}
+}
