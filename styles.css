@@ -1150,8 +1150,7 @@ body.event-active input[type="range"]{accent-color:var(--event-accent)!important
  box-shadow:inset 0 0 0 1px #e4dff00a,0 10px 24px #0004!important;
 }
 .winter-jacket-mode:before{
- content:"❄";position:absolute;right:22px;top:56px;
- color:#d5c9e00a;font-size:30px;line-height:1;pointer-events:none;
+ content:none!important;
 }
 .winter-jacket-mode h3{color:#e0d9eb!important}
 .winter-jacket-mode p{color:#c8c1d1!important}
