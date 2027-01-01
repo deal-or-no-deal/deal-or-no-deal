@@ -1185,5 +1185,5 @@ body.event-active input[type="range"]{accent-color:var(--event-accent)!important
 }
 
 /* Football Design Mode: explicitly visible in the regular DOND mode grid */
-.mode-layout>.football-design-mode{display:flex!important;flex-direction:column!important;visibility:visible!important;opacity:1!important;min-height:184px!important;height:auto!important;align-self:stretch!important;position:relative!important;order:0}
+.mode-layout>.football-design-mode{display:flex!important;flex-direction:column!important;visibility:visible!important;opacity:1!important;min-height:184px!important;height:auto!important;align-self:stretch!important;position:relative!important;order:999!important}
 .mode-layout>.football-design-mode .mode-start{display:inline-flex!important;visibility:visible!important;opacity:1!important;position:relative!important;z-index:3!important;margin-top:auto!important}
