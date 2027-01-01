@@ -14247,5 +14247,2015 @@
     "Kappa Sport",
     "Craft Teamwear",
     "Eigenmarke des Vereins"
+  ],
+  "designColors": [
+    {
+      "name": "Burgundy – Gold",
+      "rank": 1
+    },
+    {
+      "name": "Royalblau – Rubinrot",
+      "rank": 2
+    },
+    {
+      "name": "Hellblau – Perlweiß",
+      "rank": 3
+    },
+    {
+      "name": "Schwarz – Roségold",
+      "rank": 4
+    },
+    {
+      "name": "Rot – Gold",
+      "rank": 5
+    },
+    {
+      "name": "Lila – Weiß",
+      "rank": 6
+    },
+    {
+      "name": "Gelb – Grün",
+      "rank": 7
+    },
+    {
+      "name": "Türkis – Schwarz",
+      "rank": 8
+    },
+    {
+      "name": "Navy – Silber",
+      "rank": 9
+    },
+    {
+      "name": "Smaragdgrün – Creme",
+      "rank": 10
+    },
+    {
+      "name": "Kobaltblau – Orange",
+      "rank": 11
+    },
+    {
+      "name": "Korallrot – Mitternachtsblau",
+      "rank": 12
+    },
+    {
+      "name": "Lavendel – Anthrazit",
+      "rank": 13
+    },
+    {
+      "name": "Neonlimette – Graphit",
+      "rank": 14
+    },
+    {
+      "name": "Elfenbein – Kastanienbraun",
+      "rank": 15
+    },
+    {
+      "name": "Babyblau – Kirschrot",
+      "rank": 16
+    },
+    {
+      "name": "Petrol – Kupfer",
+      "rank": 17
+    },
+    {
+      "name": "Fuchsia – Schwarz",
+      "rank": 18
+    },
+    {
+      "name": "Mintgrün – Champagner",
+      "rank": 19
+    },
+    {
+      "name": "Dunkelgrün – Gold",
+      "rank": 20
+    },
+    {
+      "name": "Violett – Neonpink",
+      "rank": 21
+    },
+    {
+      "name": "Weiß – Holografiksilber",
+      "rank": 22
+    },
+    {
+      "name": "Eisblau – Nachtblau",
+      "rank": 23
+    },
+    {
+      "name": "Sand – Terrakotta",
+      "rank": 24
+    },
+    {
+      "name": "Moosgrün – Schwarz",
+      "rank": 25
+    },
+    {
+      "name": "Cyan – Magenta",
+      "rank": 26
+    },
+    {
+      "name": "Orange – Violett",
+      "rank": 27
+    },
+    {
+      "name": "Karmesinrot – Cremeweiß",
+      "rank": 28
+    },
+    {
+      "name": "Stahlgrau – Signalgelb",
+      "rank": 29
+    },
+    {
+      "name": "Bronze – Tiefblau",
+      "rank": 30
+    },
+    {
+      "name": "Pfirsich – Bordeaux",
+      "rank": 31
+    },
+    {
+      "name": "Aqua – Perlweiß",
+      "rank": 32
+    },
+    {
+      "name": "Schwarz – Neonblau",
+      "rank": 33
+    },
+    {
+      "name": "Rot – Anthrazit",
+      "rank": 34
+    },
+    {
+      "name": "Dunkelviolett – Silber",
+      "rank": 35
+    },
+    {
+      "name": "Sonnengelb – Königsblau",
+      "rank": 36
+    },
+    {
+      "name": "Waldgrün – Weiß",
+      "rank": 37
+    },
+    {
+      "name": "Rosa – Marineblau",
+      "rank": 38
+    },
+    {
+      "name": "Kupfer – Türkis",
+      "rank": 39
+    },
+    {
+      "name": "Graphit – Eisweiß",
+      "rank": 40
+    },
+    {
+      "name": "Zitronengelb – Kobaltblau",
+      "rank": 41
+    },
+    {
+      "name": "Beige – Schokobraun",
+      "rank": 42
+    },
+    {
+      "name": "Himbeerrot – Lavendel",
+      "rank": 43
+    },
+    {
+      "name": "Petrol – Gold",
+      "rank": 44
+    },
+    {
+      "name": "Neonorange – Schwarz",
+      "rank": 45
+    },
+    {
+      "name": "Saphirblau – Platin",
+      "rank": 46
+    },
+    {
+      "name": "Olivgrün – Creme",
+      "rank": 47
+    },
+    {
+      "name": "Weinrot – Hellgrau",
+      "rank": 48
+    },
+    {
+      "name": "Flieder – Mint",
+      "rank": 49
+    },
+    {
+      "name": "Schneeweiß – Tiefschwarz",
+      "rank": 50
+    },
+    {
+      "name": "Dunkelrot – Eisblau",
+      "rank": 51
+    },
+    {
+      "name": "Ultramarin – Silber",
+      "rank": 52
+    },
+    {
+      "name": "Smaragd – Roségold",
+      "rank": 53
+    },
+    {
+      "name": "Apricot – Marine",
+      "rank": 54
+    },
+    {
+      "name": "Limette – Violett",
+      "rank": 55
+    },
+    {
+      "name": "Schwarz – Champagner",
+      "rank": 56
+    },
+    {
+      "name": "Königsblau – Weiß",
+      "rank": 57
+    },
+    {
+      "name": "Rot – Schwarz",
+      "rank": 58
+    },
+    {
+      "name": "Grün – Gold",
+      "rank": 59
+    },
+    {
+      "name": "Türkis – Koralle",
+      "rank": 60
+    },
+    {
+      "name": "Nebelgrau – Bordeaux",
+      "rank": 61
+    },
+    {
+      "name": "Neonpink – Silber",
+      "rank": 62
+    },
+    {
+      "name": "Dunkelbraun – Elfenbein",
+      "rank": 63
+    },
+    {
+      "name": "Himmelblau – Orange",
+      "rank": 64
+    },
+    {
+      "name": "Aubergine – Gold",
+      "rank": 65
+    },
+    {
+      "name": "Weiß – Königsblau",
+      "rank": 66
+    },
+    {
+      "name": "Tannengrün – Rot",
+      "rank": 67
+    },
+    {
+      "name": "Platin – Schwarz",
+      "rank": 68
+    },
+    {
+      "name": "Mango – Petrol",
+      "rank": 69
+    },
+    {
+      "name": "Rauchblau – Creme",
+      "rank": 70
+    },
+    {
+      "name": "Magenta – Nachtblau",
+      "rank": 71
+    },
+    {
+      "name": "Sandgold – Weiß",
+      "rank": 72
+    },
+    {
+      "name": "Kirschrot – Silber",
+      "rank": 73
+    },
+    {
+      "name": "Jadegrün – Anthrazit",
+      "rank": 74
+    },
+    {
+      "name": "Neon-Gelb – Marineblau",
+      "rank": 75
+    },
+    {
+      "name": "Pflaume – Roségold",
+      "rank": 76
+    },
+    {
+      "name": "Eisviolett – Graphit",
+      "rank": 77
+    },
+    {
+      "name": "Ziegelrot – Beige",
+      "rank": 78
+    },
+    {
+      "name": "Cyanblau – Schwarz",
+      "rank": 79
+    },
+    {
+      "name": "Karamell – Navy",
+      "rank": 80
+    },
+    {
+      "name": "Dunkelgrün – Perlweiß",
+      "rank": 81
+    },
+    {
+      "name": "Rotgold – Mitternachtsschwarz",
+      "rank": 82
+    },
+    {
+      "name": "Pastellrosa – Taubenblau",
+      "rank": 83
+    },
+    {
+      "name": "Orange – Tiefschwarz",
+      "rank": 84
+    },
+    {
+      "name": "Amethyst – Silber",
+      "rank": 85
+    },
+    {
+      "name": "Cremeweiß – Tannengrün",
+      "rank": 86
+    },
+    {
+      "name": "Kobaltblau – Limette",
+      "rank": 87
+    },
+    {
+      "name": "Bordeaux – Hellblau",
+      "rank": 88
+    },
+    {
+      "name": "Schiefergrau – Kupfer",
+      "rank": 89
+    },
+    {
+      "name": "Neonkoralle – Weiß",
+      "rank": 90
+    },
+    {
+      "name": "Indigo – Gold",
+      "rank": 91
+    },
+    {
+      "name": "Türkis – Violett",
+      "rank": 92
+    },
+    {
+      "name": "Schwarz – Eisweiß",
+      "rank": 93
+    },
+    {
+      "name": "Rubinrot – Champagner",
+      "rank": 94
+    },
+    {
+      "name": "Sonnengelb – Anthrazit",
+      "rank": 95
+    },
+    {
+      "name": "Dunkelblau – Mint",
+      "rank": 96
+    },
+    {
+      "name": "Mohnrot – Perlweiß",
+      "rank": 97
+    },
+    {
+      "name": "Silber – Neonviolett",
+      "rank": 98
+    },
+    {
+      "name": "Waldgrün – Sand",
+      "rank": 99
+    },
+    {
+      "name": "Weiß – Holografik-Regenbogen",
+      "rank": 100
+    }
+  ],
+  "designClubs": [
+    {
+      "name": "FC Barcelona",
+      "rank": 1
+    },
+    {
+      "name": "Paris Saint-Germain",
+      "rank": 2
+    },
+    {
+      "name": "Real Madrid",
+      "rank": 3
+    },
+    {
+      "name": "Atlético Madrid",
+      "rank": 4
+    },
+    {
+      "name": "Manchester City",
+      "rank": 5
+    },
+    {
+      "name": "Manchester United",
+      "rank": 6
+    },
+    {
+      "name": "Liverpool FC",
+      "rank": 7
+    },
+    {
+      "name": "Arsenal FC",
+      "rank": 8
+    },
+    {
+      "name": "Chelsea FC",
+      "rank": 9
+    },
+    {
+      "name": "Tottenham Hotspur",
+      "rank": 10
+    },
+    {
+      "name": "Newcastle United",
+      "rank": 11
+    },
+    {
+      "name": "Aston Villa",
+      "rank": 12
+    },
+    {
+      "name": "Bayern München",
+      "rank": 13
+    },
+    {
+      "name": "Borussia Dortmund",
+      "rank": 14
+    },
+    {
+      "name": "Bayer 04 Leverkusen",
+      "rank": 15
+    },
+    {
+      "name": "RB Leipzig",
+      "rank": 16
+    },
+    {
+      "name": "Eintracht Frankfurt",
+      "rank": 17
+    },
+    {
+      "name": "SC Freiburg",
+      "rank": 18
+    },
+    {
+      "name": "VfB Stuttgart",
+      "rank": 19
+    },
+    {
+      "name": "FC Schalke 04",
+      "rank": 20
+    },
+    {
+      "name": "Werder Bremen",
+      "rank": 21
+    },
+    {
+      "name": "Hamburger SV",
+      "rank": 22
+    },
+    {
+      "name": "1. FC Köln",
+      "rank": 23
+    },
+    {
+      "name": "Borussia Mönchengladbach",
+      "rank": 24
+    },
+    {
+      "name": "1. FC Union Berlin",
+      "rank": 25
+    },
+    {
+      "name": "Juventus Turin",
+      "rank": 26
+    },
+    {
+      "name": "AC Mailand",
+      "rank": 27
+    },
+    {
+      "name": "Inter Mailand",
+      "rank": 28
+    },
+    {
+      "name": "SSC Neapel",
+      "rank": 29
+    },
+    {
+      "name": "AS Rom",
+      "rank": 30
+    },
+    {
+      "name": "Lazio Rom",
+      "rank": 31
+    },
+    {
+      "name": "Atalanta Bergamo",
+      "rank": 32
+    },
+    {
+      "name": "Ajax Amsterdam",
+      "rank": 33
+    },
+    {
+      "name": "PSV Eindhoven",
+      "rank": 34
+    },
+    {
+      "name": "Feyenoord Rotterdam",
+      "rank": 35
+    },
+    {
+      "name": "Benfica Lissabon",
+      "rank": 36
+    },
+    {
+      "name": "FC Porto",
+      "rank": 37
+    },
+    {
+      "name": "Sporting Lissabon",
+      "rank": 38
+    },
+    {
+      "name": "Celtic Glasgow",
+      "rank": 39
+    },
+    {
+      "name": "Rangers FC",
+      "rank": 40
+    },
+    {
+      "name": "Galatasaray Istanbul",
+      "rank": 41
+    },
+    {
+      "name": "Fenerbahçe Istanbul",
+      "rank": 42
+    },
+    {
+      "name": "Be■ikta■ Istanbul",
+      "rank": 43
+    },
+    {
+      "name": "Olympique Marseille",
+      "rank": 44
+    },
+    {
+      "name": "Olympique Lyon",
+      "rank": 45
+    },
+    {
+      "name": "AS Monaco",
+      "rank": 46
+    },
+    {
+      "name": "LOSC Lille",
+      "rank": 47
+    },
+    {
+      "name": "Sevilla FC",
+      "rank": 48
+    },
+    {
+      "name": "Real Betis",
+      "rank": 49
+    },
+    {
+      "name": "Valencia CF",
+      "rank": 50
+    },
+    {
+      "name": "Villarreal CF",
+      "rank": 51
+    },
+    {
+      "name": "Athletic Bilbao",
+      "rank": 52
+    },
+    {
+      "name": "Real Sociedad",
+      "rank": 53
+    },
+    {
+      "name": "Borussia Dortmund II",
+      "rank": 54
+    },
+    {
+      "name": "Boca Juniors",
+      "rank": 55
+    },
+    {
+      "name": "River Plate",
+      "rank": 56
+    },
+    {
+      "name": "Flamengo",
+      "rank": 57
+    },
+    {
+      "name": "Palmeiras",
+      "rank": 58
+    },
+    {
+      "name": "Santos FC",
+      "rank": 59
+    },
+    {
+      "name": "Corinthians",
+      "rank": 60
+    },
+    {
+      "name": "São Paulo FC",
+      "rank": 61
+    },
+    {
+      "name": "Fluminense",
+      "rank": 62
+    },
+    {
+      "name": "Botafogo",
+      "rank": 63
+    },
+    {
+      "name": "Grêmio",
+      "rank": 64
+    },
+    {
+      "name": "Club América",
+      "rank": 65
+    },
+    {
+      "name": "Chivas Guadalajara",
+      "rank": 66
+    },
+    {
+      "name": "CF Monterrey",
+      "rank": 67
+    },
+    {
+      "name": "LA Galaxy",
+      "rank": 68
+    },
+    {
+      "name": "Inter Miami",
+      "rank": 69
+    },
+    {
+      "name": "Seattle Sounders",
+      "rank": 70
+    },
+    {
+      "name": "Al-Hilal",
+      "rank": 71
+    },
+    {
+      "name": "Al-Nassr",
+      "rank": 72
+    },
+    {
+      "name": "Al-Ittihad",
+      "rank": 73
+    },
+    {
+      "name": "Urawa Red Diamonds",
+      "rank": 74
+    },
+    {
+      "name": "Kashima Antlers",
+      "rank": 75
+    },
+    {
+      "name": "Al-Ahly Kairo",
+      "rank": 76
+    },
+    {
+      "name": "Wydad Casablanca",
+      "rank": 77
+    },
+    {
+      "name": "Raja Casablanca",
+      "rank": 78
+    },
+    {
+      "name": "RSC Anderlecht",
+      "rank": 79
+    },
+    {
+      "name": "Club Brugge",
+      "rank": 80
+    },
+    {
+      "name": "Shakhtar Donezk",
+      "rank": 81
+    },
+    {
+      "name": "Dynamo Kiew",
+      "rank": 82
+    },
+    {
+      "name": "Red Bull Salzburg",
+      "rank": 83
+    },
+    {
+      "name": "Rapid Wien",
+      "rank": 84
+    },
+    {
+      "name": "Young Boys Bern",
+      "rank": 85
+    },
+    {
+      "name": "FC Basel",
+      "rank": 86
+    },
+    {
+      "name": "Olympiakos Piräus",
+      "rank": 87
+    },
+    {
+      "name": "Panathinaikos Athen",
+      "rank": 88
+    },
+    {
+      "name": "Dinamo Zagreb",
+      "rank": 89
+    },
+    {
+      "name": "Crvena zvezda",
+      "rank": 90
+    },
+    {
+      "name": "Deutschland",
+      "rank": 91
+    },
+    {
+      "name": "Brasilien",
+      "rank": 92
+    },
+    {
+      "name": "Argentinien",
+      "rank": 93
+    },
+    {
+      "name": "Frankreich",
+      "rank": 94
+    },
+    {
+      "name": "Portugal",
+      "rank": 95
+    },
+    {
+      "name": "Spanien",
+      "rank": 96
+    },
+    {
+      "name": "Italien",
+      "rank": 97
+    },
+    {
+      "name": "Niederlande",
+      "rank": 98
+    },
+    {
+      "name": "England",
+      "rank": 99
+    },
+    {
+      "name": "Japan",
+      "rank": 100
+    }
+  ],
+  "designPatterns": [
+    {
+      "name": "Blitz-Zickzack",
+      "rank": 1
+    },
+    {
+      "name": "Sternpanele",
+      "rank": 2
+    },
+    {
+      "name": "Klassisches Fünfeck-Paneling",
+      "rank": 3
+    },
+    {
+      "name": "Wirbelwellen",
+      "rank": 4
+    },
+    {
+      "name": "Eissplitter",
+      "rank": 5
+    },
+    {
+      "name": "Blitzadern",
+      "rank": 6
+    },
+    {
+      "name": "Camouflage",
+      "rank": 7
+    },
+    {
+      "name": "Graffiti-Tags",
+      "rank": 8
+    },
+    {
+      "name": "Topografische Höhenlinien",
+      "rank": 9
+    },
+    {
+      "name": "Marmoradern",
+      "rank": 10
+    },
+    {
+      "name": "Schachbrett",
+      "rank": 11
+    },
+    {
+      "name": "Diagonalstreifen",
+      "rank": 12
+    },
+    {
+      "name": "Flammenverlauf",
+      "rank": 13
+    },
+    {
+      "name": "Wabenstruktur",
+      "rank": 14
+    },
+    {
+      "name": "Dynamische Dreiecke",
+      "rank": 15
+    },
+    {
+      "name": "Kaleidoskop",
+      "rank": 16
+    },
+    {
+      "name": "Pixel-Camouflage",
+      "rank": 17
+    },
+    {
+      "name": "Geometrische Facetten",
+      "rank": 18
+    },
+    {
+      "name": "Sonnenstrahlen",
+      "rank": 19
+    },
+    {
+      "name": "Wellenringe",
+      "rank": 20
+    },
+    {
+      "name": "3D-Würfelillusion",
+      "rank": 21
+    },
+    {
+      "name": "Kometenschweife",
+      "rank": 22
+    },
+    {
+      "name": "Sternbild-Konstellationen",
+      "rank": 23
+    },
+    {
+      "name": "Planetensystem",
+      "rank": 24
+    },
+    {
+      "name": "Galaxienwirbel",
+      "rank": 25
+    },
+    {
+      "name": "Kristallbruch",
+      "rank": 26
+    },
+    {
+      "name": "Diamantfacetten",
+      "rank": 27
+    },
+    {
+      "name": "Flüssigmetall-Wellen",
+      "rank": 28
+    },
+    {
+      "name": "Carbon-Gewebeoptik",
+      "rank": 29
+    },
+    {
+      "name": "Reptilienprägung",
+      "rank": 30
+    },
+    {
+      "name": "Fischschuppen",
+      "rank": 31
+    },
+    {
+      "name": "Federstruktur",
+      "rank": 32
+    },
+    {
+      "name": "Blätteradern",
+      "rank": 33
+    },
+    {
+      "name": "Tannenzweig-Muster",
+      "rank": 34
+    },
+    {
+      "name": "Blütenrosetten",
+      "rank": 35
+    },
+    {
+      "name": "Kirschblüten-Silhouetten",
+      "rank": 36
+    },
+    {
+      "name": "Fluglinien",
+      "rank": 37
+    },
+    {
+      "name": "Rennflaggen-Karo",
+      "rank": 38
+    },
+    {
+      "name": "Rallye-Streifen",
+      "rank": 39
+    },
+    {
+      "name": "Speedlines",
+      "rank": 40
+    },
+    {
+      "name": "Flugzeug-Windkanal-Linien",
+      "rank": 41
+    },
+    {
+      "name": "Schallwellen",
+      "rank": 42
+    },
+    {
+      "name": "Herzschlag-Puls",
+      "rank": 43
+    },
+    {
+      "name": "Barcode-Streifen",
+      "rank": 44
+    },
+    {
+      "name": "QR-inspirierte Pixel",
+      "rank": 45
+    },
+    {
+      "name": "Retro-80er-Neonraster",
+      "rank": 46
+    },
+    {
+      "name": "Synthwave-Sonnenuntergang",
+      "rank": 47
+    },
+    {
+      "name": "Vaporwave-Marmor",
+      "rank": 48
+    },
+    {
+      "name": "Comic-Halftone-Punkte",
+      "rank": 49
+    },
+    {
+      "name": "Pop-Art-Punkte",
+      "rank": 50
+    },
+    {
+      "name": "Sprühnebel-Verlauf",
+      "rank": 51
+    },
+    {
+      "name": "Pinselstrich-Brushes",
+      "rank": 52
+    },
+    {
+      "name": "Aquarellwolken",
+      "rank": 53
+    },
+    {
+      "name": "Tusche-Spritzer",
+      "rank": 54
+    },
+    {
+      "name": "Batik-Wirbel",
+      "rank": 55
+    },
+    {
+      "name": "Tie-Dye-Ringe",
+      "rank": 56
+    },
+    {
+      "name": "Terrazzo-Sprenkel",
+      "rank": 57
+    },
+    {
+      "name": "Konfetti-Felder",
+      "rank": 58
+    },
+    {
+      "name": "Glitzerstaub-Verlauf",
+      "rank": 59
+    },
+    {
+      "name": "Holografische Splitter",
+      "rank": 60
+    },
+    {
+      "name": "Schneeflocken",
+      "rank": 61
+    },
+    {
+      "name": "Eiskristall-Netz",
+      "rank": 62
+    },
+    {
+      "name": "Polarlicht-Bänder",
+      "rank": 63
+    },
+    {
+      "name": "Wolkenwirbel",
+      "rank": 64
+    },
+    {
+      "name": "Regentropfen-Ringe",
+      "rank": 65
+    },
+    {
+      "name": "Wasserströmungen",
+      "rank": 66
+    },
+    {
+      "name": "Meereskorallen",
+      "rank": 67
+    },
+    {
+      "name": "Wüstendünen",
+      "rank": 68
+    },
+    {
+      "name": "Sandrippel",
+      "rank": 69
+    },
+    {
+      "name": "Vulkanische Lava-Risse",
+      "rank": 70
+    },
+    {
+      "name": "Basalt-Sechsecke",
+      "rank": 71
+    },
+    {
+      "name": "Steinbruch-Mosaik",
+      "rank": 72
+    },
+    {
+      "name": "Holzmaserung",
+      "rank": 73
+    },
+    {
+      "name": "Denim-Diagonalgewebe",
+      "rank": 74
+    },
+    {
+      "name": "Strickoptik",
+      "rank": 75
+    },
+    {
+      "name": "Ledernaht-Steppung",
+      "rank": 76
+    },
+    {
+      "name": "Basketball-Rillen",
+      "rank": 77
+    },
+    {
+      "name": "Fußballnaht-Overprint",
+      "rank": 78
+    },
+    {
+      "name": "Vintage-Panel-Konturen",
+      "rank": 79
+    },
+    {
+      "name": "Minimalistische Ton-in-Ton-Panele",
+      "rank": 80
+    },
+    {
+      "name": "Große Monogramm-Flächen",
+      "rank": 81
+    },
+    {
+      "name": "Wappen-Mikroprint",
+      "rank": 82
+    },
+    {
+      "name": "Stadtplan-Linien",
+      "rank": 83
+    },
+    {
+      "name": "Stadion-Dach-Silhouette",
+      "rank": 84
+    },
+    {
+      "name": "Tribünen-Mosaik",
+      "rank": 85
+    },
+    {
+      "name": "Landkarten-Konturen",
+      "rank": 86
+    },
+    {
+      "name": "Flaggen-Patchwork",
+      "rank": 87
+    },
+    {
+      "name": "Weltkarten-Muster",
+      "rank": 88
+    },
+    {
+      "name": "Römische Ziffern",
+      "rank": 89
+    },
+    {
+      "name": "Koordinaten-Raster",
+      "rank": 90
+    },
+    {
+      "name": "Schachfiguren-Silhouetten",
+      "rank": 91
+    },
+    {
+      "name": "Kronen-Mikromuster",
+      "rank": 92
+    },
+    {
+      "name": "Flügel-Federn",
+      "rank": 93
+    },
+    {
+      "name": "Drachen-Schuppen",
+      "rank": 94
+    },
+    {
+      "name": "Tigerstreifen",
+      "rank": 95
+    },
+    {
+      "name": "Leopardenpunkte",
+      "rank": 96
+    },
+    {
+      "name": "Zebra-Kontraststreifen",
+      "rank": 97
+    },
+    {
+      "name": "Bienenwaben",
+      "rank": 98
+    },
+    {
+      "name": "Futuristische Leiterbahnen",
+      "rank": 99
+    },
+    {
+      "name": "Abstrakte Flüssigformen",
+      "rank": 100
+    }
+  ],
+  "designPartners": [
+    {
+      "name": "Nike",
+      "rank": 1
+    },
+    {
+      "name": "adidas",
+      "rank": 2
+    },
+    {
+      "name": "Puma",
+      "rank": 3
+    },
+    {
+      "name": "New Balance",
+      "rank": 4
+    },
+    {
+      "name": "Mizuno",
+      "rank": 5
+    },
+    {
+      "name": "Umbro",
+      "rank": 6
+    },
+    {
+      "name": "Under Armour",
+      "rank": 7
+    },
+    {
+      "name": "Asics",
+      "rank": 8
+    },
+    {
+      "name": "Kappa",
+      "rank": 9
+    },
+    {
+      "name": "Joma",
+      "rank": 10
+    },
+    {
+      "name": "Macron",
+      "rank": 11
+    },
+    {
+      "name": "Hummel",
+      "rank": 12
+    },
+    {
+      "name": "Erreà",
+      "rank": 13
+    },
+    {
+      "name": "Castore",
+      "rank": 14
+    },
+    {
+      "name": "Kelme",
+      "rank": 15
+    },
+    {
+      "name": "Uhlsport",
+      "rank": 16
+    },
+    {
+      "name": "Select",
+      "rank": 17
+    },
+    {
+      "name": "Molten",
+      "rank": 18
+    },
+    {
+      "name": "Mitre",
+      "rank": 19
+    },
+    {
+      "name": "Derbystar",
+      "rank": 20
+    },
+    {
+      "name": "Decathlon / Kipsta",
+      "rank": 21
+    },
+    {
+      "name": "Diadora",
+      "rank": 22
+    },
+    {
+      "name": "Lotto",
+      "rank": 23
+    },
+    {
+      "name": "Reebok",
+      "rank": 24
+    },
+    {
+      "name": "Champion",
+      "rank": 25
+    },
+    {
+      "name": "Le Coq Sportif",
+      "rank": 26
+    },
+    {
+      "name": "Fila",
+      "rank": 27
+    },
+    {
+      "name": "Sergio Tacchini",
+      "rank": 28
+    },
+    {
+      "name": "ellesse",
+      "rank": 29
+    },
+    {
+      "name": "Patrick",
+      "rank": 30
+    },
+    {
+      "name": "Penalty",
+      "rank": 31
+    },
+    {
+      "name": "Penalty Brasil",
+      "rank": 32
+    },
+    {
+      "name": "Athleta",
+      "rank": 33
+    },
+    {
+      "name": "Topper",
+      "rank": 34
+    },
+    {
+      "name": "Kelme",
+      "rank": 35
+    },
+    {
+      "name": "Acerbis",
+      "rank": 36
+    },
+    {
+      "name": "Givova",
+      "rank": 37
+    },
+    {
+      "name": "Jako",
+      "rank": 38
+    },
+    {
+      "name": "Craft",
+      "rank": 39
+    },
+    {
+      "name": "Sondico",
+      "rank": 40
+    },
+    {
+      "name": "6pm",
+      "rank": 41
+    },
+    {
+      "name": "Louis Vuitton",
+      "rank": 42
+    },
+    {
+      "name": "Gucci",
+      "rank": 43
+    },
+    {
+      "name": "Prada",
+      "rank": 44
+    },
+    {
+      "name": "Versace",
+      "rank": 45
+    },
+    {
+      "name": "Balenciaga",
+      "rank": 46
+    },
+    {
+      "name": "Burberry",
+      "rank": 47
+    },
+    {
+      "name": "Dior",
+      "rank": 48
+    },
+    {
+      "name": "Fendi",
+      "rank": 49
+    },
+    {
+      "name": "Bottega Veneta",
+      "rank": 50
+    },
+    {
+      "name": "Armani",
+      "rank": 51
+    },
+    {
+      "name": "Moncler",
+      "rank": 52
+    },
+    {
+      "name": "Stone Island",
+      "rank": 53
+    },
+    {
+      "name": "Off-White",
+      "rank": 54
+    },
+    {
+      "name": "Supreme",
+      "rank": 55
+    },
+    {
+      "name": "Palace",
+      "rank": 56
+    },
+    {
+      "name": "A-COLD-WALL*",
+      "rank": 57
+    },
+    {
+      "name": "Fear of God",
+      "rank": 58
+    },
+    {
+      "name": "Represent",
+      "rank": 59
+    },
+    {
+      "name": "Daily Paper",
+      "rank": 60
+    },
+    {
+      "name": "Apple",
+      "rank": 61
+    },
+    {
+      "name": "Samsung",
+      "rank": 62
+    },
+    {
+      "name": "Sony",
+      "rank": 63
+    },
+    {
+      "name": "Microsoft",
+      "rank": 64
+    },
+    {
+      "name": "Beats",
+      "rank": 65
+    },
+    {
+      "name": "Bose",
+      "rank": 66
+    },
+    {
+      "name": "Bang & Olufsen",
+      "rank": 67
+    },
+    {
+      "name": "Marshall",
+      "rank": 68
+    },
+    {
+      "name": "Nothing",
+      "rank": 69
+    },
+    {
+      "name": "Google",
+      "rank": 70
+    },
+    {
+      "name": "Mercedes-Benz",
+      "rank": 71
+    },
+    {
+      "name": "BMW",
+      "rank": 72
+    },
+    {
+      "name": "Porsche",
+      "rank": 73
+    },
+    {
+      "name": "Ferrari",
+      "rank": 74
+    },
+    {
+      "name": "Lamborghini",
+      "rank": 75
+    },
+    {
+      "name": "Audi",
+      "rank": 76
+    },
+    {
+      "name": "Aston Martin",
+      "rank": 77
+    },
+    {
+      "name": "Tesla",
+      "rank": 78
+    },
+    {
+      "name": "Porsche Design",
+      "rank": 79
+    },
+    {
+      "name": "TAG Heuer",
+      "rank": 80
+    },
+    {
+      "name": "Rolex",
+      "rank": 81
+    },
+    {
+      "name": "Swatch",
+      "rank": 82
+    },
+    {
+      "name": "Casio G-Shock",
+      "rank": 83
+    },
+    {
+      "name": "LEGO",
+      "rank": 84
+    },
+    {
+      "name": "Nintendo",
+      "rank": 85
+    },
+    {
+      "name": "PlayStation",
+      "rank": 86
+    },
+    {
+      "name": "Xbox",
+      "rank": 87
+    },
+    {
+      "name": "Disney",
+      "rank": 88
+    },
+    {
+      "name": "Marvel",
+      "rank": 89
+    },
+    {
+      "name": "Star Wars",
+      "rank": 90
+    },
+    {
+      "name": "Red Bull",
+      "rank": 91
+    },
+    {
+      "name": "Monster Energy",
+      "rank": 92
+    },
+    {
+      "name": "Coca-Cola",
+      "rank": 93
+    },
+    {
+      "name": "Pepsi",
+      "rank": 94
+    },
+    {
+      "name": "Spotify",
+      "rank": 95
+    },
+    {
+      "name": "Netflix",
+      "rank": 96
+    },
+    {
+      "name": "YouTube",
+      "rank": 97
+    },
+    {
+      "name": "Vans",
+      "rank": 98
+    },
+    {
+      "name": "Converse",
+      "rank": 99
+    },
+    {
+      "name": "Timberland",
+      "rank": 100
+    }
+  ],
+  "designMaterials": [
+    {
+      "name": "Klassisches Kunstleder",
+      "rank": 1
+    },
+    {
+      "name": "Polyurethan (PU)",
+      "rank": 2
+    },
+    {
+      "name": "Thermoplastisches Polyurethan (TPU)",
+      "rank": 3
+    },
+    {
+      "name": "Recyceltes PU",
+      "rank": 4
+    },
+    {
+      "name": "Mikrofaser-Kunstleder",
+      "rank": 5
+    },
+    {
+      "name": "Texturiertes Kunstleder",
+      "rank": 6
+    },
+    {
+      "name": "Weiches Soft-Touch-PU",
+      "rank": 7
+    },
+    {
+      "name": "Strukturiertes High-Grip-PU",
+      "rank": 8
+    },
+    {
+      "name": "Nahtlos verschweißte Polymerhaut",
+      "rank": 9
+    },
+    {
+      "name": "Mehrschichtiger Verbundwerkstoff",
+      "rank": 10
+    },
+    {
+      "name": "Naturkautschuk",
+      "rank": 11
+    },
+    {
+      "name": "Synthetischer Gummi",
+      "rank": 12
+    },
+    {
+      "name": "Recycelter Gummi",
+      "rank": 13
+    },
+    {
+      "name": "Silikonbeschichtung",
+      "rank": 14
+    },
+    {
+      "name": "Latex-ähnliche Elastomerschicht",
+      "rank": 15
+    },
+    {
+      "name": "EVA-Schaum-Verbund",
+      "rank": 16
+    },
+    {
+      "name": "Memory-Schaum-Optik",
+      "rank": 17
+    },
+    {
+      "name": "Mikroporöser Schaum",
+      "rank": 18
+    },
+    {
+      "name": "Leichtes Polymer",
+      "rank": 19
+    },
+    {
+      "name": "Hochdichtes Polymer",
+      "rank": 20
+    },
+    {
+      "name": "Wildleder-Optik",
+      "rank": 21
+    },
+    {
+      "name": "Mikrofaser-Wildleder",
+      "rank": 22
+    },
+    {
+      "name": "Velours-Oberfläche",
+      "rank": 23
+    },
+    {
+      "name": "Nubuk-Optik",
+      "rank": 24
+    },
+    {
+      "name": "Glattleder-Optik",
+      "rank": 25
+    },
+    {
+      "name": "Geprägte Lederstruktur",
+      "rank": 26
+    },
+    {
+      "name": "Recyceltes Lederfaser-Material",
+      "rank": 27
+    },
+    {
+      "name": "Veganes Lederalternativmaterial",
+      "rank": 28
+    },
+    {
+      "name": "Denim-Gewebe",
+      "rank": 29
+    },
+    {
+      "name": "Jeansstoff-Optik",
+      "rank": 30
+    },
+    {
+      "name": "Canvas-Gewebe",
+      "rank": 31
+    },
+    {
+      "name": "Ripstop-Nylon",
+      "rank": 32
+    },
+    {
+      "name": "Polyester-Mikrofaser",
+      "rank": 33
+    },
+    {
+      "name": "Recyceltes Polyester",
+      "rank": 34
+    },
+    {
+      "name": "Nylon-Gewebe",
+      "rank": 35
+    },
+    {
+      "name": "Jacquard-Textil",
+      "rank": 36
+    },
+    {
+      "name": "3D-Strickgewebe",
+      "rank": 37
+    },
+    {
+      "name": "Mesh-Textur",
+      "rank": 38
+    },
+    {
+      "name": "Cordura-Optik",
+      "rank": 39
+    },
+    {
+      "name": "Neopren-Oberfläche",
+      "rank": 40
+    },
+    {
+      "name": "Karbonfaser-Verbundoptik",
+      "rank": 41
+    },
+    {
+      "name": "Carbon-Look-Folie",
+      "rank": 42
+    },
+    {
+      "name": "Glasfaser-Verbundoptik",
+      "rank": 43
+    },
+    {
+      "name": "Aramidfaser-Verbundoptik",
+      "rank": 44
+    },
+    {
+      "name": "Basaltfaser-Optik",
+      "rank": 45
+    },
+    {
+      "name": "Aluminium-Finish",
+      "rank": 46
+    },
+    {
+      "name": "Gebürstetes Metall-Finish",
+      "rank": 47
+    },
+    {
+      "name": "Titan-Look-Beschichtung",
+      "rank": 48
+    },
+    {
+      "name": "Chrom-Finish",
+      "rank": 49
+    },
+    {
+      "name": "Kupfer-Finish",
+      "rank": 50
+    },
+    {
+      "name": "Gold-Metallic-Beschichtung",
+      "rank": 51
+    },
+    {
+      "name": "Silber-Metallic-Beschichtung",
+      "rank": 52
+    },
+    {
+      "name": "Roségold-Finish",
+      "rank": 53
+    },
+    {
+      "name": "Bronze-Finish",
+      "rank": 54
+    },
+    {
+      "name": "Perlmutt-Effekt",
+      "rank": 55
+    },
+    {
+      "name": "Irideszierende Folie",
+      "rank": 56
+    },
+    {
+      "name": "Holografische Folie",
+      "rank": 57
+    },
+    {
+      "name": "Prismatische Beschichtung",
+      "rank": 58
+    },
+    {
+      "name": "Reflektierende Mikroperlen",
+      "rank": 59
+    },
+    {
+      "name": "Fluoreszierende Oberfläche",
+      "rank": 60
+    },
+    {
+      "name": "Glitzer-Lackoptik",
+      "rank": 61
+    },
+    {
+      "name": "Feiner Metallic-Flake",
+      "rank": 62
+    },
+    {
+      "name": "Grober Glitzer-Effekt",
+      "rank": 63
+    },
+    {
+      "name": "Mattlack-Finish",
+      "rank": 64
+    },
+    {
+      "name": "Seidenmatt-Finish",
+      "rank": 65
+    },
+    {
+      "name": "Hochglanz-Finish",
+      "rank": 66
+    },
+    {
+      "name": "Soft-Matte-Beschichtung",
+      "rank": 67
+    },
+    {
+      "name": "Gummierte Soft-Touch-Schicht",
+      "rank": 68
+    },
+    {
+      "name": "Samtige Beflockung",
+      "rank": 69
+    },
+    {
+      "name": "Beflockte Mikrofaser",
+      "rank": 70
+    },
+    {
+      "name": "Keramik-Look-Beschichtung",
+      "rank": 71
+    },
+    {
+      "name": "Porzellan-Optik",
+      "rank": 72
+    },
+    {
+      "name": "Marmor-Verbundoptik",
+      "rank": 73
+    },
+    {
+      "name": "Granit-Sprenkel-Finish",
+      "rank": 74
+    },
+    {
+      "name": "Terrazzo-Verbundoptik",
+      "rank": 75
+    },
+    {
+      "name": "Steintextur-Prägung",
+      "rank": 76
+    },
+    {
+      "name": "Holzmaserungs-Folie",
+      "rank": 77
+    },
+    {
+      "name": "Bambusfaser-Verbundoptik",
+      "rank": 78
+    },
+    {
+      "name": "Kork-Verbundoptik",
+      "rank": 79
+    },
+    {
+      "name": "Papierfaser-Verbundoptik",
+      "rank": 80
+    },
+    {
+      "name": "Recycelte PET-Faser",
+      "rank": 81
+    },
+    {
+      "name": "Algenbasierter Biokunststoff",
+      "rank": 82
+    },
+    {
+      "name": "Maisstärke-Biopolymer",
+      "rank": 83
+    },
+    {
+      "name": "Zellulosefaser-Verbund",
+      "rank": 84
+    },
+    {
+      "name": "Pilzmyzel-Lederoptik",
+      "rank": 85
+    },
+    {
+      "name": "Kaktusleder-Optik",
+      "rank": 86
+    },
+    {
+      "name": "Ananasfaser-Textiloptik",
+      "rank": 87
+    },
+    {
+      "name": "Bio-basiertes TPU",
+      "rank": 88
+    },
+    {
+      "name": "Recycelter Meereskunststoff",
+      "rank": 89
+    },
+    {
+      "name": "Upcycling-Textilmix",
+      "rank": 90
+    },
+    {
+      "name": "Transluzentes Polymer",
+      "rank": 91
+    },
+    {
+      "name": "Milchglas-Optik",
+      "rank": 92
+    },
+    {
+      "name": "Kristallklare Harzoptik",
+      "rank": 93
+    },
+    {
+      "name": "Glas-Look-Verbundfinish",
+      "rank": 94
+    },
+    {
+      "name": "Rauchglas-Effekt",
+      "rank": 95
+    },
+    {
+      "name": "Eisglas-Optik",
+      "rank": 96
+    },
+    {
+      "name": "Kristall-Prismen-Finish",
+      "rank": 97
+    },
+    {
+      "name": "Sandgestrahlte Oberfläche",
+      "rank": 98
+    },
+    {
+      "name": "Lasergravierte Mikrotextur",
+      "rank": 99
+    },
+    {
+      "name": "3D-geprägte Reliefoberfläche",
+      "rank": 100
+    }
   ]
 }
